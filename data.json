@@ -78,7 +78,7 @@
     "language": "de",
     "updated_at": "2026-12-26T10:15:00Z"
   },
-  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>\n    @media(prefers-reduced-motion:no-preference){\n      svg[data-forma] > g > path{animation:spawn .64s cubic-bezier(.36,.05,.16,1) both}\n      svg[data-forma] > g > circle{animation:seed .74s ease both}\n      \n    }\n    @keyframes spawn{0%,12%{clip-path:circle(0% at var(--x) var(--y))}100%{clip-path:circle(125% at var(--x) var(--y))}}\n    @keyframes seed{0%,85%,100%{opacity:0}12%,45%{opacity:1}}\n    \n  </style><g transform=\"rotate(0 6 6)\"><circle cx=\"6\" cy=\"1.5\" r=\".32\" opacity=\"0\" style=\"animation-delay:0ms\"/><path data-seed=\"6 1.5\" style=\"--x:50%;--y:17.857142857142858%;animation-delay:0ms\" d=\"M2.5 0H9.5L6 3.5Z\"/></g><g transform=\"rotate(90 6 6)\"><circle cx=\"6\" cy=\"1.5\" r=\".32\" opacity=\"0\" style=\"animation-delay:85ms\"/><path data-seed=\"6 1.5\" style=\"--x:50%;--y:17.857142857142858%;animation-delay:85ms\" d=\"M2.5 0H9.5L6 3.5Z\"/></g><g transform=\"rotate(180 6 6)\"><circle cx=\"6\" cy=\"1.5\" r=\".32\" opacity=\"0\" style=\"animation-delay:170ms\"/><path data-seed=\"6 1.5\" style=\"--x:50%;--y:17.857142857142858%;animation-delay:170ms\" d=\"M2.5 0H9.5L6 3.5Z\"/></g><g transform=\"rotate(270 6 6)\"><circle cx=\"6\" cy=\"1.5\" r=\".32\" opacity=\"0\" style=\"animation-delay:255ms\"/><path data-seed=\"6 1.5\" style=\"--x:50%;--y:17.857142857142858%;animation-delay:255ms\" d=\"M2.5 0H9.5L6 3.5Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"6\" cy=\"6\" r=\".32\" opacity=\"0\" style=\"animation-delay:340ms\"/><path data-seed=\"6 6\" style=\"--x:50%;--y:50%;animation-delay:340ms\" d=\"M6 4.25L7.75 6L6 7.75L4.25 6Z\"/></g></svg>",
+  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>\n    @media(prefers-reduced-motion:no-preference){\n      svg[data-forma] > g > path{animation:spawn .64s cubic-bezier(.36,.05,.16,1) both}\n      svg[data-forma] > g > circle{animation:seed .74s ease both}\n    }\n    @keyframes spawn{0%,12%{clip-path:circle(0% at var(--x) var(--y))}100%{clip-path:circle(125% at var(--x) var(--y))}}\n    @keyframes seed{0%,85%,100%{opacity:0}12%,45%{opacity:1}}\n  </style><g transform=\"rotate(0 6 6)\"><circle cx=\"6.00\" cy=\"6.00\" r=\".32\" opacity=\"0\" style=\"animation-delay:0ms\"/><path data-seed=\"6.00 6.00\" style=\"--x:50%;--y:50%;animation-delay:0ms\" d=\"M6.00 3.70L8.30 6.00L6.00 8.30L3.70 6.00Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"6.00\" cy=\"1.40\" r=\".32\" opacity=\"0\" style=\"animation-delay:75ms\"/><path data-seed=\"6.00 1.40\" style=\"--x:50%;--y:17.1429%;animation-delay:75ms\" d=\"M5.15 0.00L6.85 0.00L6.85 2.80L5.15 2.80Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"10.60\" cy=\"6.00\" r=\".32\" opacity=\"0\" style=\"animation-delay:150ms\"/><path data-seed=\"10.60 6.00\" style=\"--x:82.8571%;--y:50%;animation-delay:150ms\" d=\"M9.20 5.15L12.00 5.15L12.00 6.85L9.20 6.85Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"6.00\" cy=\"10.60\" r=\".32\" opacity=\"0\" style=\"animation-delay:225ms\"/><path data-seed=\"6.00 10.60\" style=\"--x:50%;--y:82.8571%;animation-delay:225ms\" d=\"M5.15 9.20L6.85 9.20L6.85 12.00L5.15 12.00Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"1.40\" cy=\"6.00\" r=\".32\" opacity=\"0\" style=\"animation-delay:300ms\"/><path data-seed=\"1.40 6.00\" style=\"--x:17.1429%;--y:50%;animation-delay:300ms\" d=\"M0.00 5.15L2.80 5.15L2.80 6.85L0.00 6.85Z\"/></g></svg>",
   "translations": {
     "de": {
       "Interconnection, electricity grid & hyperscale data center hub": "Internetknoten, Stromnetz & Hyperscale-Rechenzentrumshub",
@@ -6283,6 +6283,63 @@
         }
       ]
     },
+    "tech:hyperscale-data-center-corridor-0a3aa986-9bbb-4df7-8d83-b14bcd9b4780": {
+      "level": 9,
+      "explainer": "hyperscale-data-center-corridor",
+      "explainer_text": {
+        "headline": "A causeway pairs Singapore's finance and regulation with Johor's land and power to host AI compute.",
+        "caption": "Johor becomes an overflow market for land-constrained Singapore, while heavy reliance on natural gas leaves clean power as a major challenge."
+      },
+      "description": [
+        "Malaysia's Johor state is rapidly emerging as a major hyperscale data center hub, with planned capacity scaling to 5,800MW and attracting over $15 billion in investments from tech giants like Microsoft, Google, and AWS. This surge is primarily fueled by the escalating demand for AI compute power. Johor's growth is also a consequence of land constraints in neighboring Singapore, positioning it as a critical overflow market.",
+        "The expansion presents significant energy challenges, as Malaysia relies heavily on natural gas. The country is actively pursuing renewable energy solutions, including solar and potentially nuclear power, to meet the immense electricity demands of AI infrastructure while adhering to climate commitments. This strategic development is reshaping Malaysia's economic identity, moving beyond its role as a semiconductor packaging center to become a foundational infrastructure platform for regional AI development.",
+        "The unique binational compute corridor formed with Singapore, connected by causeway, leverages Singapore's regulatory and financial strengths with Malaysia's advantages in land availability and power. This collaboration facilitates large-scale AI infrastructure deployment."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "2022-10-20",
+          "event": "Bridge Data Centres and anchor tenant ByteDance opened phase 1 of the MY06 hyperscale data centre in Sedenak, Johor (first of three buildings, 110MW project).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mida.gov.my/media-release/bridge-data-centres-and-bytedance-celebrate-grand-opening-of-the-first-phase-hyperscale-data-centre-my06-in-johor-malaysia/",
+            "title": "Bridge Data Centres and ByteDance celebrate grand opening of the first phase hyperscale data centre MY06 in Johor, Malaysia"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2024-07-30",
+          "event": "AirTrunk's 150MW hyperscale data centre JHB1 in Johor Bahru began operations, with over 50MW in the first phases for large technology customers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.freemalaysiatoday.com/category/business/2024/07/30/australia-based-airtrunk-opens-ai-ready-data-centre-in-johor",
+            "title": "Australia-based AirTrunk opens AI-ready data centre in Johor"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-06",
+          "event": "Knight Frank reported Johor aggregate data centre capacity nearly doubled to 5.8GW in the 12 months to Q2 2025, with 1.1% vacancy and 260MW leased in H1 2025.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.malaymail.com/news/malaysia/2025/09/25/malaysias-policy-push-turns-johor-into-top-asia-pacific-data-centre-destination/192322",
+            "title": "Malaysia's policy push turns Johor into top Asia-Pacific data centre destination"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Over the next five to 10 years, I believe that a world-class Hypercenter will need to develop about three to six gigawatts of installed capacity to keep a seat at the table of frontier AI.",
+          "verdict": null,
+          "about": {
+            "title": "National AI compute infrastructure (AI hypercenters)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
+        }
+      ]
+    },
     "tech:room-temperature-superconductor-a6ed737c-8deb-4e74-9714-9162377ec6f3": {
       "level": 2,
       "explainer": "room-temperature-superconductor",
@@ -6336,526 +6393,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-343"
-        }
-      ]
-    },
-    "tech:transactive-energy-platforms-9dc8f9ea-062c-4405-acff-2fa61c334669": {
-      "level": 6,
-      "explainer": "transactive-energy-platforms",
-      "explainer_text": {
-        "headline": "A live price signal reaches each device, and the device shifts when it uses power.",
-        "caption": "Buildings, EV chargers and water heaters can move demand by minutes or hours without giving up essential functions."
-      },
-      "description": [
-        "Transactive energy platforms coordinate supply and demand through market-based, distributed coordination rather than centralized command-and-control. They expose real-time price signals that reflect the cost of electricity, and grid-edge devices such as thermostats, EV chargers, batteries, water heaters and industrial equipment respond to those signals automatically. The architecture uses layered communication that passes price information from wholesale markets through distribution networks to devices, and it aggregates flexibility offers back up the same layers. Devices can shift consumption by minutes or hours without hurting core function, for example through a refrigerator compressor delay, slower EV charging or HVAC pre-cooling.",
-        "The traditional grid is centralized and one-directional, and it struggles to accommodate rooftop solar, home batteries and EVs that both consume and supply power. Transactive platforms address grid congestion at peak times, curtailment of renewables and the lack of price signals, and they enable price discovery from real-time supply and demand. Because local intelligence decides without a central system tracking every device, the approach enables more variable renewables, deferred upgrades and lower costs.",
-        "By 2015, pilot programs had coordinated thousands of residential devices through dynamic pricing. Research initiatives in the Pacific Northwest also tested transactive coordination among buildings and distribution feeders. As of 2025, early pilots in high-renewable regions had demonstrated the viability of peer-to-peer energy trading, with economic benefits and increased engagement. Regulatory frameworks are still evolving to accommodate new market structures, with open challenges around consumer protection, grid stability and equitable access."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1978-07",
-          "event": "Schweppe (MIT) described utilities and customers buying and selling power at real-time rates set by supply and demand, with multilevel controls and home microcomputers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/1350403.htm",
-            "title": "Power Systems 2000: Hierarchical Control Strategies (IEEE Spectrum 15(7), 42-47)"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1981-09",
-          "event": "Schweppe, Tabors and Kirtley (MIT) proposed Homeostatic Control: customer-site computers respond to utility generating cost in a utility/customer marketplace.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/5232528",
-            "title": "Homeostatic control: the utility/customer marketplace for electric power"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1991",
-          "event": "First full-scale experiment in real-time pricing control of thermal storage: three New York customers on an experimental real-time rate, with an automated energy management system responding to the price (winter 1989-90).",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.osti.gov/biblio/5841593",
-            "title": "An experiment in real time pricing for control of electric thermal storage systems"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "Energy Trading Platforms for Blockchain",
-          "verdict": "persisted",
-          "about": {
-            "title": "Energy Trading Platforms for Blockchain",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-204"
-        },
-        {
-          "year": 2020,
-          "statement": "In 2018, companies in Singapore started buying and selling renewable energy certificates on a blockchain-powered system.",
-          "verdict": "faded",
-          "about": {
-            "title": "Energy Trading Platforms for Blockchain",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-218"
-        }
-      ]
-    },
-    "tech:transactive-energy-platforms-03b297be-d814-46b9-942b-c29fc5122eed": {
-      "level": 6,
-      "explainer": "transactive-energy-platforms",
-      "explainer_text": {
-        "headline": "A live price signal reaches each device, and the device shifts when it uses power.",
-        "caption": "Buildings, EV chargers and water heaters can move demand by minutes or hours without giving up essential functions."
-      },
-      "description": [
-        "Transactive energy platforms coordinate supply and demand through market-based, distributed coordination rather than centralized command-and-control. They expose real-time price signals that reflect the cost of electricity, and grid-edge devices such as thermostats, EV chargers, batteries, water heaters and industrial equipment respond to those signals automatically. The architecture uses layered communication that passes price information from wholesale markets through distribution networks to devices, and it aggregates flexibility offers back up the same layers. Devices can shift consumption by minutes or hours without hurting core function, for example through a refrigerator compressor delay, slower EV charging or HVAC pre-cooling.",
-        "The traditional grid is centralized and one-directional, and it struggles to accommodate rooftop solar, home batteries and EVs that both consume and supply power. Transactive platforms address grid congestion at peak times, curtailment of renewables and the lack of price signals, and they enable price discovery from real-time supply and demand. Because local intelligence decides without a central system tracking every device, the approach enables more variable renewables, deferred upgrades and lower costs.",
-        "By 2015, pilot programs had coordinated thousands of residential devices through dynamic pricing. Research initiatives in the Pacific Northwest also tested transactive coordination among buildings and distribution feeders. As of 2025, early pilots in high-renewable regions had demonstrated the viability of peer-to-peer energy trading, with economic benefits and increased engagement. Regulatory frameworks are still evolving to accommodate new market structures, with open challenges around consumer protection, grid stability and equitable access."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1978-07",
-          "event": "Schweppe (MIT) described utilities and customers buying and selling power at real-time rates set by supply and demand, with multilevel controls and home microcomputers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/1350403.htm",
-            "title": "Power Systems 2000: Hierarchical Control Strategies (IEEE Spectrum 15(7), 42-47)"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1981-09",
-          "event": "Schweppe, Tabors and Kirtley (MIT) proposed Homeostatic Control: customer-site computers respond to utility generating cost in a utility/customer marketplace.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/5232528",
-            "title": "Homeostatic control: the utility/customer marketplace for electric power"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1991",
-          "event": "First full-scale experiment in real-time pricing control of thermal storage: three New York customers on an experimental real-time rate, with an automated energy management system responding to the price (winter 1989-90).",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.osti.gov/biblio/5841593",
-            "title": "An experiment in real time pricing for control of electric thermal storage systems"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "Energy Trading Platforms for Blockchain",
-          "verdict": "persisted",
-          "about": {
-            "title": "Energy Trading Platforms for Blockchain",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-204"
-        },
-        {
-          "year": 2020,
-          "statement": "In 2018, companies in Singapore started buying and selling renewable energy certificates on a blockchain-powered system.",
-          "verdict": "faded",
-          "about": {
-            "title": "Energy Trading Platforms for Blockchain",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-218"
-        }
-      ]
-    },
-    "tech:decentralised-energy-grid-ceb674e7-6570-422a-a26d-8581f39fb9aa": {
-      "level": 8,
-      "explainer": "decentralised-energy-grid",
-      "explainer_text": {
-        "headline": "Power is made close to where it is used, and a smart grid balances where it goes.",
-        "caption": "Surplus can be stored in a battery or sold to neighbours or the main grid, and shorter distances reduce transmission losses."
-      },
-      "description": [
-        "A decentralised energy grid integrates distributed energy resources—such as rooftop photovoltaics, local battery storage, heat pumps, and bidirectional electric vehicles—into a coordinated, two-way power system. Software orchestration and smart inverters allow local clusters to balance supply and demand or island during central-grid disruptions.",
-        "Expanding rapidly across utilities, industrial campuses, and rural electrification projects, decentralised grids improve resilience and accelerate renewable integration. Key hurdles include interconnection queues, distribution-level visibility, cybersecurity of millions of endpoints, and regulatory reform."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1980",
-          "event": "Schweppe, Tabors, Kirtley and others (MIT) described Homeostatic Utility Control in IEEE Transactions on Power Apparatus and Systems. It keeps supply and demand in equilibrium through time-varying spot prices, communication with customers and frequency-adaptive load control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://manuscript.isc.ac/Inventory/49/1187602.htm",
-            "title": "Homeostatic Utility Control"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2000-11",
-          "event": "Marnay, Rubio and Siddiqui (Berkeley Lab, CERTS) described the microgrid: small generators, storage and loads acting as one controllable entity toward the main grid. They set out the application, with no experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/843057",
-            "title": "Shape of the microgrid"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2001",
-          "event": "A microgrid for 12 houses at Gaidouromantra, Kythnos, was set up under EU projects. It had PV, lead-acid batteries and a diesel backup. SMA tested early bidirectional battery inverters there, and the project tested network control algorithms under real conditions.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://kleanindustries.com/insights/market-analysis-reports/how-one-island-hopes-to-stay-above-water-by-pioneering-a-solar-powered-microgrid/",
-            "title": "How one island hopes to stay above water by pioneering a solar-powered microgrid"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2005",
-          "event": "A microgrid of fuel cells, photovoltaics and a sodium-sulfur battery, all behind inverters, ran at the Aichi EXPO 2005 site in the NEDO regional power grid demonstration. It separated from the utility grid and stayed controllable through load changes for about three weeks.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.jstage.jst.go.jp/article/ieejpes/127/1/127_1_145/_article/-char/en",
-            "title": "A Study of Isolated Operation of a Microgrid Configured with New Energy Generators"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2008-11",
-          "event": "E-Energy Modellstadt Mannheim, led by MVV Energie, began demonstrating an intelligent model grid in a field test with up to 1,500 real participants. It covered decentralised renewable generation, storage and two-way communication between operators and end users.",
-          "confidence": "low",
-          "source": {
-            "url": "https://iee.fraunhofer.de/en/research_projects/search/2012/e-energy-modellstadt-mannheim--model-city-mannheim-.html",
-            "title": "E-Energy Modellstadt Mannheim (Model City Mannheim)"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "To implement this on a large scale, however, the grid must also transition from a unidirectional power flow model — from large power plants to consumers — to a “smart grid” that supports bi-directional flows from diverse sources and locations.",
-          "verdict": "faded",
-          "about": {
-            "title": "Smart grids and distributed energy",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2024-002"
-        }
-      ]
-    },
-    "tech:high-temperature-superconductivity-5aabf943-14ad-4e68-a69d-3660c9d2565c": {
-      "level": 8,
-      "explainer": "high-temperature-superconductivity",
-      "explainer_text": {
-        "headline": "Cooled with liquid nitrogen, these materials carry current with zero resistance.",
-        "caption": "A conventional conductor loses energy as heat along the way, while a superconductor loses none to resistance."
-      },
-      "description": [
-        "High-temperature superconductivity (HTS) unlocks zero-resistance electrical conduction and extreme magnetic fields using liquid-nitrogen or compact closed-cycle cryocoolers rather than scarce liquid helium. Second-generation REBCO coated conductors have dramatically improved mechanical strength and current density.",
-        "Commercializing across compact fusion magnets, lossless urban power cables, MRI scanners, maglev transport, and superconducting electronics, broader adoption hinges on scaling tape manufacturing to drive down cost."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1986",
-          "event": "Bednorz and Müller at IBM Zürich found superconductivity at 35 K in La-Ba-Cu-O, the start of copper-oxide high-Tc superconductors.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/High-temperature_superconductivity",
-            "title": "High-temperature superconductivity"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1987-02",
-          "event": "Wu, Chu and colleagues at Houston and Alabama showed a Y-Ba-Cu-O transition at 80-93 K, above liquid nitrogen temperature, by resistance and magnetic measurements.",
-          "confidence": "high",
-          "source": {
-            "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.58.908",
-            "title": "Superconductivity at 93 K in a new mixed-phase Y-Ba-Cu-O compound system at ambient pressure"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1987-07",
-          "event": "IBM built dc SQUIDs from YBa2Cu3Oy thin films, a working lab device that combines film, weak links and loop.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6474777",
-            "title": "Quantum interference devices made from superconducting oxide thin films"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1996-06",
-          "event": "Illinois Superconductor reported a field trial of its HTS SpectrumMaster filter at a Southwestern Bell Mobile Systems commercial cell site in Dallas.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://rcrwireless.com/19960624/archived-articles/national-briefs-2",
-            "title": "National briefs (RCR Wireless, 1996-06-24)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1997-01",
-          "event": "Illinois Superconductor reported SpectrumMaster HTS filter systems shipped and installed at four commercial US locations, with $600,000 in orders. NIST dates the start of sales to 1996.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://rcrwireless.com/19970106/archived-articles/ill-superconductor-notes-new-orders",
-            "title": "Ill. Superconductor notes new orders (RCR Wireless, 1997-01-06)"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "Superconductors can unlock high-speed energy transportation without resistive loss.",
-          "verdict": null,
-          "about": {
-            "title": "Superconductors",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-313"
-        },
-        {
-          "year": 2025,
-          "statement": "Superconductors are materials that can conduct electricity without resistance when cooled below a critical temperature, enabling highly efficient power transmission, advanced computing, and next-generation energy storage.",
-          "verdict": null,
-          "about": {
-            "title": "Superconductors",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-343"
-        }
-      ]
-    },
-    "tech:hyperscale-ai-data-center-infrastructure-b8c10b15-deb8-4a07-80ee-3dcd8298e980": {
-      "level": 8,
-      "explainer": "hyperscale-ai-data-center-infrastructure",
-      "explainer_text": {
-        "headline": "Tens of thousands of GPUs train a frontier model in unison, linked by ultra-low-latency networks.",
-        "caption": "The dense heat makes technologies such as liquid cooling essential, and a single campus can reach gigawatt-scale power use, like a small city."
-      },
-      "description": [
-        "The AI infrastructure buildout represents the largest capital expenditure program in technology history. Microsoft, Google, Amazon, and Meta are each investing $50-80 billion annually in data center construction, primarily for AI training and inference. Individual campuses are reaching gigawatt-scale power consumption, equivalent to small cities. Novel cooling technologies, such as liquid and immersion cooling, are essential to manage the heat density generated by AI accelerators.",
-        "This massive investment in physical infrastructure creates a significant moat for US AI leadership. Training frontier models necessitates clusters of tens of thousands of GPUs operating in unison, interconnected by ultra-low-latency networks. The sheer engineering complexity involved in constructing and operating these facilities at scale acts as a substantial competitive barrier. The industry's pivot towards inference infrastructure in 2026 is also driving demand for distributed, modular 'micro-data centers' positioned closer to end users.",
-        "The immense energy demands of AI data centers are actively reshaping US energy policy. Hyperscalers are securing power purchase agreements with diverse sources, including nuclear, geothermal, and gas plants equipped with carbon capture systems. However, some data center projects are experiencing grid connection delays of 5-7 years due to insufficient transmission infrastructure. This energy constraint is emerging as a potential limiting factor for AI scaling, possibly preceding computing limitations."
-      ],
-      "history": [
-        {
-          "level": 4,
-          "reached_on": "2013",
-          "event": "Stanford and NVIDIA researchers build a lab cluster of 16 GPU servers linked by InfiniBand and MPI. It trains neural networks with over 11 billion parameters, which shows that a GPU cluster on a low-latency interconnect can do large-scale AI training.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://hgpu.org/?p=9617",
-            "title": "Deep learning with COTS HPC systems"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2020-05-19",
-          "event": "Microsoft unveils an Azure AI supercomputer with 10,000 GPUs and 285,000 CPU cores, built with and for OpenAI to train its large models.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://news.microsoft.com/source/features/innovation/openai-azure-supercomputer/",
-            "title": "Microsoft announces new supercomputer, lays out vision for future AI work"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "Over the next five to 10 years, I believe that a world-class Hypercenter will need to develop about three to six gigawatts of installed capacity to keep a seat at the table of frontier AI.",
-          "verdict": null,
-          "about": {
-            "title": "National AI compute infrastructure (AI hypercenters)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
-        },
-        {
-          "year": 2025,
-          "statement": "Data centers play a key role in the development and training of AI language models, as they provide the massive amounts of electricity, storage, and cloud computing power needed to support their operations.",
-          "verdict": null,
-          "about": {
-            "title": "Data Center Cities",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-452"
-        },
-        {
-          "year": 2025,
-          "statement": "Google parent Alphabet, Amazon, Meta, and Microsoft are each projected to spend $70 billion to more than $100 billion on AI-related capital expenditures in 2025",
-          "verdict": null,
-          "about": {
-            "title": "Hyperscaler AI capital expenditure",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-004"
-        },
-        {
-          "year": 2025,
-          "statement": "McKinsey analysis suggests that, in a midrange scenario, demand for AI-ready data center capacity will rise at an average rate of 33 percent a year between 2023 and 2030.",
-          "verdict": null,
-          "about": {
-            "title": "AI data center capacity demand",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-006"
-        },
-        {
-          "year": 2025,
-          "statement": "This means that about 70 percent of total demand for data center capacity will be for data centers equipped to host workloads from AI systems by 2030.",
-          "verdict": null,
-          "about": {
-            "title": "AI share of data center demand",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-007"
-        },
-        {
-          "year": 2026,
-          "statement": "US data centers running AI workloads alone are projected to consume as much electricity by 2030 as California does today.",
-          "verdict": null,
-          "about": {
-            "title": "AI data center electricity use",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2026-017"
-        },
-        {
-          "year": 2026,
-          "statement": "The race for AI supremacy has supercharged data centers. Hyperscale AI data centers pack powerful computer chips into synchronized clusters.",
-          "verdict": null,
-          "about": {
-            "title": "Hyperscale AI data centers",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2026-010"
-        }
-      ]
-    },
-    "tech:ultra-high-voltage-dc-transmission-4c527c33-eb57-4ea3-9f88-8e602440bc6c": {
-      "level": 7,
-      "explainer": "ultra-high-voltage-dc-transmission",
-      "explainer_text": {
-        "headline": "Power makes the long journey as direct current at ±800 kV or more, then returns to AC.",
-        "caption": "With losses as low as 3% per thousand kilometres, gigawatts from remote renewable sites can reach distant population centres."
-      },
-      "description": [
-        "Ultra-High Voltage Direct Current (UHVDC) transmission operates at voltage levels of ±800kV and above, converting AC power to DC for long-distance transport to minimize resistive losses. Sophisticated converter stations at each end manage this AC/DC conversion. These systems can transport gigawatts of power over 3,000 kilometers with losses as low as 3% per thousand kilometers, significantly outperforming traditional AC lines.",
-        "UHVDC addresses the geographic mismatch between renewable energy sources and population centers, making large-scale renewable projects in remote areas economically viable. It also helps mitigate renewable intermittency by enabling power pooling across vast regions and can interconnect asynchronous AC grids, fostering continental-scale energy markets.",
-        "Large-scale UHVDC networks are operational, notably in China, with multiple ±800kV and ±1100kV lines. Global projects are emerging, and subsea UHVDC cables are being developed for offshore wind integration. UHVDC is becoming essential for the energy transition, creating a \"planetary energy web\" for enhanced grid stability and resilience."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1976-12",
-          "event": "Hydro-Québec's research institute IREQ reported laboratory switching-surge and DC-bias flashover tests of line and station insulation for ±600 to ±1200 kV DC, under an EPRI project.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/servlets/purl/7215545",
-            "title": "Bipolar HVDC Transmission System Study Between ±600 kV and ±1200 kV: Insulation Studies (EPRI EL-395)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2006-12",
-          "event": "ABB set up an 800 kV class long-term test circuit at STRI in Ludvika to test transformer and wall bushings, arresters, reactors and other equipment outdoors.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.nsenergybusiness.com/?p=101145",
-            "title": "ABB 800 kV HVDC test site"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009-12",
-          "event": "China Southern Power Grid and Siemens put the first pole of the Yunnan-Guangdong ±800 kV link into operation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.tdworld.com/overhead-transmission/article/20958443/china-southern-power-grid-puts-worlds-first-800-kv-high-voltage-direct-current-link-into-operation",
-            "title": "China Southern Power Grid puts world's first 800 kV HVDC link into operation"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "In the near-future, we will transport clean energy from production sites to areas where power is needed, using a new kind of power grid being tested in China.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Ultra-High-Voltage Direct Current and Macro Grids",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-201"
-        },
-        {
-          "year": 2020,
-          "statement": "In the near-future, we will transport clean energy from production sites to areas where power is needed using a new kind of power grid being tested in China.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Ultra-High-Voltage Direct Current and Macro Grids",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-215"
-        },
-        {
-          "year": 2021,
-          "statement": "In the near future, we will transport clean energy from production sites to destinations in need using a new kind of power grid now being tested in China.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Ultra-High-Voltage Direct Current and Macro Grids",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-400"
-        },
-        {
-          "year": 2022,
-          "statement": "In the near future, we will transport clean energy from production sites to demand areas using a new kind of power grid now being tested in China.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Ultra-High-Voltage Direct Current and Macro Grids",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-558"
-        },
-        {
-          "year": 2023,
-          "statement": "China’s State Grid plans to invest $22 billion in eight ultra-high-voltage direct current power transmission line projects to connect far-flung utility-scale renewable energy plants to its cities, hundreds or thousands of miles away.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Ultra-High-Voltage Power Lines",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-120"
-        },
-        {
-          "year": 2024,
-          "statement": "Ultra high voltage (UHV) power lines can efficiently carry electricity over long distances with minimal loss, enabling energy optimization across vast areas.",
-          "verdict": null,
-          "about": {
-            "title": "UHV Power Lines",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-312"
-        },
-        {
-          "year": 2025,
-          "statement": "Ultra-high voltage (UHV) power lines transmit electricity over long distances with minimal energy loss, supporting large-scale renewable energy integration and improving grid efficiency.",
-          "verdict": null,
-          "about": {
-            "title": "UHV Power Lines",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-342"
         }
       ]
     },
@@ -6953,6 +6490,276 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-003"
+        }
+      ]
+    },
+    "tech:hyperscale-ai-data-center-build-out-ff7fabae-6dfd-490e-bedb-f2884723ece6": {
+      "level": 7,
+      "explainer": "hyperscale-ai-data-center-build-out",
+      "explainer_text": {
+        "headline": "Gulf states are building AI compute at home, closer to the users it serves.",
+        "caption": "Local halls, fed by low-cost fossil and renewable energy, are meant to cut latency and keep model training and deployment under domestic control. Full operation is still in progress."
+      },
+      "description": [
+        "The Gulf region is witnessing an unprecedented surge in data center construction, primarily focused on AI infrastructure. Saudi Arabia's $2.7 billion Hexagon Data Centre initiative and the UAE's ambitious Stargate project, targeting 1GW of AI compute, exemplify this trend. Major tech players like Google Cloud and Microsoft are committing billions to establish AI hubs, underscoring the region's strategic importance.",
+        "This rapid expansion is fueled by a desire for AI sovereignty, enabling domestic control over AI model training and deployment. Owning this physical infrastructure reduces latency for regional users and provides leverage in global tech partnerships. The convergence of abundant, low-cost energy (both fossil and renewable), a strategic geographical location bridging Europe and Asia, and substantial sovereign capital positions the Gulf as a prime location for hosting these critical compute facilities. The potential repurposing of projects like NEOM towards data center infrastructure highlights the pragmatic adaptation to market demands.",
+        "While significant progress has been made in establishing the physical infrastructure, the full operationalization and widespread commercial deployment of these AI-dedicated data centers are still in progress. The current phase represents a system prototype within operational environments, with ongoing construction and integration of advanced AI compute capabilities."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2024-09-12",
+          "event": "Groq and Aramco Digital announced a partnership to build the largest AI inference data center in Saudi Arabia, using Groq LPUs and offered through Aramco Digital's nawat marketplace.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://groq.com/blog/groq-aramco-data-center-partnership",
+            "title": "Groq and Aramco Digital Partner to Establish World-leading Data Center"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2025-02-10",
+          "event": "Groq said it was delivering AI inference to customers worldwide through GroqCloud from its Dammam data center, built with Aramco Digital. A trade report dated 2025-02-09 says GroqCloud was live on 19,000 LPUs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://groq.com/news/saudi-arabia-announces-1-5-billion-expansion-to-fuel-ai-powered-economy-with-ai-tech-leader-groq",
+            "title": "Saudi Arabia Announces $1.5 Billion Expansion to Fuel AI-powered Economy with AI Tech Leader Groq"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Over the next five to 10 years, I believe that a world-class Hypercenter will need to develop about three to six gigawatts of installed capacity to keep a seat at the table of frontier AI.",
+          "verdict": null,
+          "about": {
+            "title": "National AI compute infrastructure (AI hypercenters)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
+        },
+        {
+          "year": 2026,
+          "statement": "The race for AI supremacy has supercharged data centers. Hyperscale AI data centers pack powerful computer chips into synchronized clusters.",
+          "verdict": null,
+          "about": {
+            "title": "Hyperscale AI data centers",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2026-010"
+        }
+      ]
+    },
+    "tech:decentralised-energy-grid-ceb674e7-6570-422a-a26d-8581f39fb9aa": {
+      "level": 8,
+      "explainer": "decentralised-energy-grid",
+      "explainer_text": {
+        "headline": "Power is made close to where it is used, and a smart grid balances where it goes.",
+        "caption": "Surplus can be stored in a battery or sold to neighbours or the main grid, and shorter distances reduce transmission losses."
+      },
+      "description": [
+        "A decentralised energy grid integrates distributed energy resources—such as rooftop photovoltaics, local battery storage, heat pumps, and bidirectional electric vehicles—into a coordinated, two-way power system. Software orchestration and smart inverters allow local clusters to balance supply and demand or island during central-grid disruptions.",
+        "Expanding rapidly across utilities, industrial campuses, and rural electrification projects, decentralised grids improve resilience and accelerate renewable integration. Key hurdles include interconnection queues, distribution-level visibility, cybersecurity of millions of endpoints, and regulatory reform."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1980",
+          "event": "Schweppe, Tabors, Kirtley and others (MIT) described Homeostatic Utility Control in IEEE Transactions on Power Apparatus and Systems. It keeps supply and demand in equilibrium through time-varying spot prices, communication with customers and frequency-adaptive load control.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://manuscript.isc.ac/Inventory/49/1187602.htm",
+            "title": "Homeostatic Utility Control"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2000-11",
+          "event": "Marnay, Rubio and Siddiqui (Berkeley Lab, CERTS) described the microgrid: small generators, storage and loads acting as one controllable entity toward the main grid. They set out the application, with no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/843057",
+            "title": "Shape of the microgrid"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2001",
+          "event": "A microgrid for 12 houses at Gaidouromantra, Kythnos, was set up under EU projects. It had PV, lead-acid batteries and a diesel backup. SMA tested early bidirectional battery inverters there, and the project tested network control algorithms under real conditions.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://kleanindustries.com/insights/market-analysis-reports/how-one-island-hopes-to-stay-above-water-by-pioneering-a-solar-powered-microgrid/",
+            "title": "How one island hopes to stay above water by pioneering a solar-powered microgrid"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2005",
+          "event": "A microgrid of fuel cells, photovoltaics and a sodium-sulfur battery, all behind inverters, ran at the Aichi EXPO 2005 site in the NEDO regional power grid demonstration. It separated from the utility grid and stayed controllable through load changes for about three weeks.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.jstage.jst.go.jp/article/ieejpes/127/1/127_1_145/_article/-char/en",
+            "title": "A Study of Isolated Operation of a Microgrid Configured with New Energy Generators"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2008-11",
+          "event": "E-Energy Modellstadt Mannheim, led by MVV Energie, began demonstrating an intelligent model grid in a field test with up to 1,500 real participants. It covered decentralised renewable generation, storage and two-way communication between operators and end users.",
+          "confidence": "low",
+          "source": {
+            "url": "https://iee.fraunhofer.de/en/research_projects/search/2012/e-energy-modellstadt-mannheim--model-city-mannheim-.html",
+            "title": "E-Energy Modellstadt Mannheim (Model City Mannheim)"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "To implement this on a large scale, however, the grid must also transition from a unidirectional power flow model — from large power plants to consumers — to a “smart grid” that supports bi-directional flows from diverse sources and locations.",
+          "verdict": "faded",
+          "about": {
+            "title": "Smart grids and distributed energy",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2024-002"
+        }
+      ]
+    },
+    "tech:ultra-high-voltage-power-grid-c6bf1abd-a50d-4f13-aaad-2e47aab22129": {
+      "level": 9,
+      "explainer": "ultra-high-voltage-power-grid",
+      "explainer_text": {
+        "headline": "Very high voltage moves the same power with less current, so the wire loses less as heat.",
+        "caption": "China's ±1,100 kV DC line can carry 12 GW over 3,293 km, from Xinjiang to Anhui, with minimal loss."
+      },
+      "description": [
+        "State Grid Corporation operates the world's largest and most technologically advanced long-distance power transmission network. The record-setting ±1,100kV DC line from Changji to Guquan transmits 12 GW over 3,293 km, connecting Xinjiang's wind farms to Anhui's industrial centers with minimal energy loss.",
+        "This UHV infrastructure is crucial for China's renewable energy strategy, overcoming the geographical challenge of transmitting power from remote solar and wind farms to distant urban demand centers. China's extensive network of 45 UHV lines is unique globally, addressing the \"stranded energy\" problem.",
+        "Recent reports indicate that the rapid adoption of solar and wind power has outpaced transmission capacity, creating a bottleneck that UHV expansion is working to resolve. The grid's development is now a limiting factor in China's renewable energy deployment speed."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1986",
+          "event": "China starts a preliminary study of UHV AC transmission.",
+          "confidence": "low",
+          "source": {
+            "url": "https://pekingensight.substack.com/p/dont-blink-secret-of-chinas-power",
+            "title": "Don't blink: the secret of China's power"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1994",
+          "event": "China completes its first megavolt UHV research line.",
+          "confidence": "low",
+          "source": {
+            "url": "https://pekingensight.substack.com/p/dont-blink-secret-of-chinas-power",
+            "title": "Don't blink: the secret of China's power"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2009-01",
+          "event": "State Grid puts the 1,000 kV AC Jindongnan-Nanyang-Jingmen UHV demonstration line (about 650 km) into operation between the North and Central China grids.",
+          "confidence": "high",
+          "source": {
+            "url": "https://spectrum.ieee.org/chinas-ambitious-plan-to-build-the-worlds-biggest-supergrid",
+            "title": "China's Ambitious Plan to Build the World's Biggest Supergrid"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2010-07",
+          "event": "The Xiangjiaba-Shanghai +/-800 kV UHVDC line (6.4 GW, 1,907 km) goes into service, the first UHVDC line, with converters from ABB.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Ultra-high-voltage_electricity_transmission_in_China",
+            "title": "Ultra-high-voltage electricity transmission in China"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019",
+          "event": "China has more than 30,000 km of UHV lines done and 19 of 30 proposed lines; UHV lines moved 161.5 TWh of hydro, wind and solar in 2017.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/chinas-ambitious-plan-to-build-the-worlds-biggest-supergrid",
+            "title": "China's Ambitious Plan to Build the World's Biggest Supergrid"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "In the near-future, we will transport clean energy from production sites to areas where power is needed, using a new kind of power grid being tested in China.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Ultra-High-Voltage Direct Current and Macro Grids",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-201"
+        },
+        {
+          "year": 2020,
+          "statement": "In the near-future, we will transport clean energy from production sites to areas where power is needed using a new kind of power grid being tested in China.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Ultra-High-Voltage Direct Current and Macro Grids",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-215"
+        },
+        {
+          "year": 2021,
+          "statement": "In the near future, we will transport clean energy from production sites to destinations in need using a new kind of power grid now being tested in China.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Ultra-High-Voltage Direct Current and Macro Grids",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-400"
+        },
+        {
+          "year": 2022,
+          "statement": "In the near future, we will transport clean energy from production sites to demand areas using a new kind of power grid now being tested in China.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Ultra-High-Voltage Direct Current and Macro Grids",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-558"
+        },
+        {
+          "year": 2023,
+          "statement": "China’s State Grid plans to invest $22 billion in eight ultra-high-voltage direct current power transmission line projects to connect far-flung utility-scale renewable energy plants to its cities, hundreds or thousands of miles away.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Ultra-High-Voltage Power Lines",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-120"
+        },
+        {
+          "year": 2024,
+          "statement": "Ultra high voltage (UHV) power lines can efficiently carry electricity over long distances with minimal loss, enabling energy optimization across vast areas.",
+          "verdict": null,
+          "about": {
+            "title": "UHV Power Lines",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-312"
+        },
+        {
+          "year": 2025,
+          "statement": "Ultra-high voltage (UHV) power lines transmit electricity over long distances with minimal energy loss, supporting large-scale renewable energy integration and improving grid efficiency.",
+          "verdict": null,
+          "about": {
+            "title": "UHV Power Lines",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-342"
         }
       ]
     },
@@ -7230,94 +7037,123 @@
         }
       ]
     },
-    "tech:hyperscale-data-center-corridor-0a3aa986-9bbb-4df7-8d83-b14bcd9b4780": {
-      "level": 9,
-      "explainer": "hyperscale-data-center-corridor",
+    "tech:high-temperature-superconductivity-5aabf943-14ad-4e68-a69d-3660c9d2565c": {
+      "level": 8,
+      "explainer": "high-temperature-superconductivity",
       "explainer_text": {
-        "headline": "A causeway pairs Singapore's finance and regulation with Johor's land and power to host AI compute.",
-        "caption": "Johor becomes an overflow market for land-constrained Singapore, while heavy reliance on natural gas leaves clean power as a major challenge."
+        "headline": "Cooled with liquid nitrogen, these materials carry current with zero resistance.",
+        "caption": "A conventional conductor loses energy as heat along the way, while a superconductor loses none to resistance."
       },
       "description": [
-        "Malaysia's Johor state is rapidly emerging as a major hyperscale data center hub, with planned capacity scaling to 5,800MW and attracting over $15 billion in investments from tech giants like Microsoft, Google, and AWS. This surge is primarily fueled by the escalating demand for AI compute power. Johor's growth is also a consequence of land constraints in neighboring Singapore, positioning it as a critical overflow market.",
-        "The expansion presents significant energy challenges, as Malaysia relies heavily on natural gas. The country is actively pursuing renewable energy solutions, including solar and potentially nuclear power, to meet the immense electricity demands of AI infrastructure while adhering to climate commitments. This strategic development is reshaping Malaysia's economic identity, moving beyond its role as a semiconductor packaging center to become a foundational infrastructure platform for regional AI development.",
-        "The unique binational compute corridor formed with Singapore, connected by causeway, leverages Singapore's regulatory and financial strengths with Malaysia's advantages in land availability and power. This collaboration facilitates large-scale AI infrastructure deployment."
+        "High-temperature superconductivity (HTS) unlocks zero-resistance electrical conduction and extreme magnetic fields using liquid-nitrogen or compact closed-cycle cryocoolers rather than scarce liquid helium. Second-generation REBCO coated conductors have dramatically improved mechanical strength and current density.",
+        "Commercializing across compact fusion magnets, lossless urban power cables, MRI scanners, maglev transport, and superconducting electronics, broader adoption hinges on scaling tape manufacturing to drive down cost."
       ],
       "history": [
         {
-          "level": 7,
-          "reached_on": "2022-10-20",
-          "event": "Bridge Data Centres and anchor tenant ByteDance opened phase 1 of the MY06 hyperscale data centre in Sedenak, Johor (first of three buildings, 110MW project).",
+          "level": 1,
+          "reached_on": "1986",
+          "event": "Bednorz and Müller at IBM Zürich found superconductivity at 35 K in La-Ba-Cu-O, the start of copper-oxide high-Tc superconductors.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.mida.gov.my/media-release/bridge-data-centres-and-bytedance-celebrate-grand-opening-of-the-first-phase-hyperscale-data-centre-my06-in-johor-malaysia/",
-            "title": "Bridge Data Centres and ByteDance celebrate grand opening of the first phase hyperscale data centre MY06 in Johor, Malaysia"
+            "url": "https://en.wikipedia.org/wiki/High-temperature_superconductivity",
+            "title": "High-temperature superconductivity"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1987-02",
+          "event": "Wu, Chu and colleagues at Houston and Alabama showed a Y-Ba-Cu-O transition at 80-93 K, above liquid nitrogen temperature, by resistance and magnetic measurements.",
+          "confidence": "high",
+          "source": {
+            "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.58.908",
+            "title": "Superconductivity at 93 K in a new mixed-phase Y-Ba-Cu-O compound system at ambient pressure"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1987-07",
+          "event": "IBM built dc SQUIDs from YBa2Cu3Oy thin films, a working lab device that combines film, weak links and loop.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/6474777",
+            "title": "Quantum interference devices made from superconducting oxide thin films"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1996-06",
+          "event": "Illinois Superconductor reported a field trial of its HTS SpectrumMaster filter at a Southwestern Bell Mobile Systems commercial cell site in Dallas.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://rcrwireless.com/19960624/archived-articles/national-briefs-2",
+            "title": "National briefs (RCR Wireless, 1996-06-24)"
           }
         },
         {
           "level": 8,
-          "reached_on": "2024-07-30",
-          "event": "AirTrunk's 150MW hyperscale data centre JHB1 in Johor Bahru began operations, with over 50MW in the first phases for large technology customers.",
+          "reached_on": "1997-01",
+          "event": "Illinois Superconductor reported SpectrumMaster HTS filter systems shipped and installed at four commercial US locations, with $600,000 in orders. NIST dates the start of sales to 1996.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.freemalaysiatoday.com/category/business/2024/07/30/australia-based-airtrunk-opens-ai-ready-data-centre-in-johor",
-            "title": "Australia-based AirTrunk opens AI-ready data centre in Johor"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-06",
-          "event": "Knight Frank reported Johor aggregate data centre capacity nearly doubled to 5.8GW in the 12 months to Q2 2025, with 1.1% vacancy and 260MW leased in H1 2025.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.malaymail.com/news/malaysia/2025/09/25/malaysias-policy-push-turns-johor-into-top-asia-pacific-data-centre-destination/192322",
-            "title": "Malaysia's policy push turns Johor into top Asia-Pacific data centre destination"
+            "url": "https://rcrwireless.com/19970106/archived-articles/ill-superconductor-notes-new-orders",
+            "title": "Ill. Superconductor notes new orders (RCR Wireless, 1997-01-06)"
           }
         }
       ],
       "forecasts": [
         {
           "year": 2024,
-          "statement": "Over the next five to 10 years, I believe that a world-class Hypercenter will need to develop about three to six gigawatts of installed capacity to keep a seat at the table of frontier AI.",
+          "statement": "Superconductors can unlock high-speed energy transportation without resistive loss.",
           "verdict": null,
           "about": {
-            "title": "National AI compute infrastructure (AI hypercenters)",
+            "title": "Superconductors",
             "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-313"
+        },
+        {
+          "year": 2025,
+          "statement": "Superconductors are materials that can conduct electricity without resistance when cooled below a critical temperature, enabling highly efficient power transmission, advanced computing, and next-generation energy storage.",
+          "verdict": null,
+          "about": {
+            "title": "Superconductors",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-343"
         }
       ]
     },
-    "tech:hyperscale-ai-data-center-build-out-ff7fabae-6dfd-490e-bedb-f2884723ece6": {
-      "level": 7,
-      "explainer": "hyperscale-ai-data-center-build-out",
+    "tech:hyperscale-ai-data-center-infrastructure-b8c10b15-deb8-4a07-80ee-3dcd8298e980": {
+      "level": 8,
+      "explainer": "hyperscale-ai-data-center-infrastructure",
       "explainer_text": {
-        "headline": "Gulf states are building AI compute at home, closer to the users it serves.",
-        "caption": "Local halls, fed by low-cost fossil and renewable energy, are meant to cut latency and keep model training and deployment under domestic control. Full operation is still in progress."
+        "headline": "Tens of thousands of GPUs train a frontier model in unison, linked by ultra-low-latency networks.",
+        "caption": "The dense heat makes technologies such as liquid cooling essential, and a single campus can reach gigawatt-scale power use, like a small city."
       },
       "description": [
-        "The Gulf region is witnessing an unprecedented surge in data center construction, primarily focused on AI infrastructure. Saudi Arabia's $2.7 billion Hexagon Data Centre initiative and the UAE's ambitious Stargate project, targeting 1GW of AI compute, exemplify this trend. Major tech players like Google Cloud and Microsoft are committing billions to establish AI hubs, underscoring the region's strategic importance.",
-        "This rapid expansion is fueled by a desire for AI sovereignty, enabling domestic control over AI model training and deployment. Owning this physical infrastructure reduces latency for regional users and provides leverage in global tech partnerships. The convergence of abundant, low-cost energy (both fossil and renewable), a strategic geographical location bridging Europe and Asia, and substantial sovereign capital positions the Gulf as a prime location for hosting these critical compute facilities. The potential repurposing of projects like NEOM towards data center infrastructure highlights the pragmatic adaptation to market demands.",
-        "While significant progress has been made in establishing the physical infrastructure, the full operationalization and widespread commercial deployment of these AI-dedicated data centers are still in progress. The current phase represents a system prototype within operational environments, with ongoing construction and integration of advanced AI compute capabilities."
+        "The AI infrastructure buildout represents the largest capital expenditure program in technology history. Microsoft, Google, Amazon, and Meta are each investing $50-80 billion annually in data center construction, primarily for AI training and inference. Individual campuses are reaching gigawatt-scale power consumption, equivalent to small cities. Novel cooling technologies, such as liquid and immersion cooling, are essential to manage the heat density generated by AI accelerators.",
+        "This massive investment in physical infrastructure creates a significant moat for US AI leadership. Training frontier models necessitates clusters of tens of thousands of GPUs operating in unison, interconnected by ultra-low-latency networks. The sheer engineering complexity involved in constructing and operating these facilities at scale acts as a substantial competitive barrier. The industry's pivot towards inference infrastructure in 2026 is also driving demand for distributed, modular 'micro-data centers' positioned closer to end users.",
+        "The immense energy demands of AI data centers are actively reshaping US energy policy. Hyperscalers are securing power purchase agreements with diverse sources, including nuclear, geothermal, and gas plants equipped with carbon capture systems. However, some data center projects are experiencing grid connection delays of 5-7 years due to insufficient transmission infrastructure. This energy constraint is emerging as a potential limiting factor for AI scaling, possibly preceding computing limitations."
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "2024-09-12",
-          "event": "Groq and Aramco Digital announced a partnership to build the largest AI inference data center in Saudi Arabia, using Groq LPUs and offered through Aramco Digital's nawat marketplace.",
+          "level": 4,
+          "reached_on": "2013",
+          "event": "Stanford and NVIDIA researchers build a lab cluster of 16 GPU servers linked by InfiniBand and MPI. It trains neural networks with over 11 billion parameters, which shows that a GPU cluster on a low-latency interconnect can do large-scale AI training.",
           "confidence": "medium",
           "source": {
-            "url": "https://groq.com/blog/groq-aramco-data-center-partnership",
-            "title": "Groq and Aramco Digital Partner to Establish World-leading Data Center"
+            "url": "https://hgpu.org/?p=9617",
+            "title": "Deep learning with COTS HPC systems"
           }
         },
         {
           "level": 7,
-          "reached_on": "2025-02-10",
-          "event": "Groq said it was delivering AI inference to customers worldwide through GroqCloud from its Dammam data center, built with Aramco Digital. A trade report dated 2025-02-09 says GroqCloud was live on 19,000 LPUs.",
+          "reached_on": "2020-05-19",
+          "event": "Microsoft unveils an Azure AI supercomputer with 10,000 GPUs and 285,000 CPU cores, built with and for OpenAI to train its large models.",
           "confidence": "medium",
           "source": {
-            "url": "https://groq.com/news/saudi-arabia-announces-1-5-billion-expansion-to-fuel-ai-powered-economy-with-ai-tech-leader-groq",
-            "title": "Saudi Arabia Announces $1.5 Billion Expansion to Fuel AI-powered Economy with AI Tech Leader Groq"
+            "url": "https://news.microsoft.com/source/features/innovation/openai-azure-supercomputer/",
+            "title": "Microsoft announces new supercomputer, lays out vision for future AI work"
           }
         }
       ],
@@ -7331,6 +7167,56 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
+        },
+        {
+          "year": 2025,
+          "statement": "Data centers play a key role in the development and training of AI language models, as they provide the massive amounts of electricity, storage, and cloud computing power needed to support their operations.",
+          "verdict": null,
+          "about": {
+            "title": "Data Center Cities",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-452"
+        },
+        {
+          "year": 2025,
+          "statement": "Google parent Alphabet, Amazon, Meta, and Microsoft are each projected to spend $70 billion to more than $100 billion on AI-related capital expenditures in 2025",
+          "verdict": null,
+          "about": {
+            "title": "Hyperscaler AI capital expenditure",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-004"
+        },
+        {
+          "year": 2025,
+          "statement": "McKinsey analysis suggests that, in a midrange scenario, demand for AI-ready data center capacity will rise at an average rate of 33 percent a year between 2023 and 2030.",
+          "verdict": null,
+          "about": {
+            "title": "AI data center capacity demand",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-006"
+        },
+        {
+          "year": 2025,
+          "statement": "This means that about 70 percent of total demand for data center capacity will be for data centers equipped to host workloads from AI systems by 2030.",
+          "verdict": null,
+          "about": {
+            "title": "AI share of data center demand",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-007"
+        },
+        {
+          "year": 2026,
+          "statement": "US data centers running AI workloads alone are projected to consume as much electricity by 2030 as California does today.",
+          "verdict": null,
+          "about": {
+            "title": "AI data center electricity use",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2026-017"
         },
         {
           "year": 2026,
@@ -7344,67 +7230,181 @@
         }
       ]
     },
-    "tech:ultra-high-voltage-power-grid-c6bf1abd-a50d-4f13-aaad-2e47aab22129": {
-      "level": 9,
-      "explainer": "ultra-high-voltage-power-grid",
+    "tech:transactive-energy-platforms-9dc8f9ea-062c-4405-acff-2fa61c334669": {
+      "level": 6,
+      "explainer": "transactive-energy-platforms",
       "explainer_text": {
-        "headline": "Very high voltage moves the same power with less current, so the wire loses less as heat.",
-        "caption": "China's ±1,100 kV DC line can carry 12 GW over 3,293 km, from Xinjiang to Anhui, with minimal loss."
+        "headline": "A live price signal reaches each device, and the device shifts when it uses power.",
+        "caption": "Buildings, EV chargers and water heaters can move demand by minutes or hours without giving up essential functions."
       },
       "description": [
-        "State Grid Corporation operates the world's largest and most technologically advanced long-distance power transmission network. The record-setting ±1,100kV DC line from Changji to Guquan transmits 12 GW over 3,293 km, connecting Xinjiang's wind farms to Anhui's industrial centers with minimal energy loss.",
-        "This UHV infrastructure is crucial for China's renewable energy strategy, overcoming the geographical challenge of transmitting power from remote solar and wind farms to distant urban demand centers. China's extensive network of 45 UHV lines is unique globally, addressing the \"stranded energy\" problem.",
-        "Recent reports indicate that the rapid adoption of solar and wind power has outpaced transmission capacity, creating a bottleneck that UHV expansion is working to resolve. The grid's development is now a limiting factor in China's renewable energy deployment speed."
+        "Transactive energy platforms coordinate supply and demand through market-based, distributed coordination rather than centralized command-and-control. They expose real-time price signals that reflect the cost of electricity, and grid-edge devices such as thermostats, EV chargers, batteries, water heaters and industrial equipment respond to those signals automatically. The architecture uses layered communication that passes price information from wholesale markets through distribution networks to devices, and it aggregates flexibility offers back up the same layers. Devices can shift consumption by minutes or hours without hurting core function, for example through a refrigerator compressor delay, slower EV charging or HVAC pre-cooling.",
+        "The traditional grid is centralized and one-directional, and it struggles to accommodate rooftop solar, home batteries and EVs that both consume and supply power. Transactive platforms address grid congestion at peak times, curtailment of renewables and the lack of price signals, and they enable price discovery from real-time supply and demand. Because local intelligence decides without a central system tracking every device, the approach enables more variable renewables, deferred upgrades and lower costs.",
+        "By 2015, pilot programs had coordinated thousands of residential devices through dynamic pricing. Research initiatives in the Pacific Northwest also tested transactive coordination among buildings and distribution feeders. As of 2025, early pilots in high-renewable regions had demonstrated the viability of peer-to-peer energy trading, with economic benefits and increased engagement. Regulatory frameworks are still evolving to accommodate new market structures, with open challenges around consumer protection, grid stability and equitable access."
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1986",
-          "event": "China starts a preliminary study of UHV AC transmission.",
-          "confidence": "low",
+          "level": 1,
+          "reached_on": "1978-07",
+          "event": "Schweppe (MIT) described utilities and customers buying and selling power at real-time rates set by supply and demand, with multilevel controls and home microcomputers.",
+          "confidence": "medium",
           "source": {
-            "url": "https://pekingensight.substack.com/p/dont-blink-secret-of-chinas-power",
-            "title": "Don't blink: the secret of China's power"
+            "url": "https://search.isc.ac/inventory/49/1350403.htm",
+            "title": "Power Systems 2000: Hierarchical Control Strategies (IEEE Spectrum 15(7), 42-47)"
           }
         },
         {
-          "level": 4,
-          "reached_on": "1994",
-          "event": "China completes its first megavolt UHV research line.",
+          "level": 2,
+          "reached_on": "1981-09",
+          "event": "Schweppe, Tabors and Kirtley (MIT) proposed Homeostatic Control: customer-site computers respond to utility generating cost in a utility/customer marketplace.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/5232528",
+            "title": "Homeostatic control: the utility/customer marketplace for electric power"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1991",
+          "event": "First full-scale experiment in real-time pricing control of thermal storage: three New York customers on an experimental real-time rate, with an automated energy management system responding to the price (winter 1989-90).",
           "confidence": "low",
           "source": {
-            "url": "https://pekingensight.substack.com/p/dont-blink-secret-of-chinas-power",
-            "title": "Don't blink: the secret of China's power"
+            "url": "https://www.osti.gov/biblio/5841593",
+            "title": "An experiment in real time pricing for control of electric thermal storage systems"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Energy Trading Platforms for Blockchain",
+          "verdict": "persisted",
+          "about": {
+            "title": "Energy Trading Platforms for Blockchain",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-204"
+        },
+        {
+          "year": 2020,
+          "statement": "In 2018, companies in Singapore started buying and selling renewable energy certificates on a blockchain-powered system.",
+          "verdict": "faded",
+          "about": {
+            "title": "Energy Trading Platforms for Blockchain",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-218"
+        }
+      ]
+    },
+    "tech:transactive-energy-platforms-03b297be-d814-46b9-942b-c29fc5122eed": {
+      "level": 6,
+      "explainer": "transactive-energy-platforms",
+      "explainer_text": {
+        "headline": "A live price signal reaches each device, and the device shifts when it uses power.",
+        "caption": "Buildings, EV chargers and water heaters can move demand by minutes or hours without giving up essential functions."
+      },
+      "description": [
+        "Transactive energy platforms coordinate supply and demand through market-based, distributed coordination rather than centralized command-and-control. They expose real-time price signals that reflect the cost of electricity, and grid-edge devices such as thermostats, EV chargers, batteries, water heaters and industrial equipment respond to those signals automatically. The architecture uses layered communication that passes price information from wholesale markets through distribution networks to devices, and it aggregates flexibility offers back up the same layers. Devices can shift consumption by minutes or hours without hurting core function, for example through a refrigerator compressor delay, slower EV charging or HVAC pre-cooling.",
+        "The traditional grid is centralized and one-directional, and it struggles to accommodate rooftop solar, home batteries and EVs that both consume and supply power. Transactive platforms address grid congestion at peak times, curtailment of renewables and the lack of price signals, and they enable price discovery from real-time supply and demand. Because local intelligence decides without a central system tracking every device, the approach enables more variable renewables, deferred upgrades and lower costs.",
+        "By 2015, pilot programs had coordinated thousands of residential devices through dynamic pricing. Research initiatives in the Pacific Northwest also tested transactive coordination among buildings and distribution feeders. As of 2025, early pilots in high-renewable regions had demonstrated the viability of peer-to-peer energy trading, with economic benefits and increased engagement. Regulatory frameworks are still evolving to accommodate new market structures, with open challenges around consumer protection, grid stability and equitable access."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1978-07",
+          "event": "Schweppe (MIT) described utilities and customers buying and selling power at real-time rates set by supply and demand, with multilevel controls and home microcomputers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://search.isc.ac/inventory/49/1350403.htm",
+            "title": "Power Systems 2000: Hierarchical Control Strategies (IEEE Spectrum 15(7), 42-47)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1981-09",
+          "event": "Schweppe, Tabors and Kirtley (MIT) proposed Homeostatic Control: customer-site computers respond to utility generating cost in a utility/customer marketplace.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/5232528",
+            "title": "Homeostatic control: the utility/customer marketplace for electric power"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1991",
+          "event": "First full-scale experiment in real-time pricing control of thermal storage: three New York customers on an experimental real-time rate, with an automated energy management system responding to the price (winter 1989-90).",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.osti.gov/biblio/5841593",
+            "title": "An experiment in real time pricing for control of electric thermal storage systems"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Energy Trading Platforms for Blockchain",
+          "verdict": "persisted",
+          "about": {
+            "title": "Energy Trading Platforms for Blockchain",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-204"
+        },
+        {
+          "year": 2020,
+          "statement": "In 2018, companies in Singapore started buying and selling renewable energy certificates on a blockchain-powered system.",
+          "verdict": "faded",
+          "about": {
+            "title": "Energy Trading Platforms for Blockchain",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-218"
+        }
+      ]
+    },
+    "tech:ultra-high-voltage-dc-transmission-4c527c33-eb57-4ea3-9f88-8e602440bc6c": {
+      "level": 7,
+      "explainer": "ultra-high-voltage-dc-transmission",
+      "explainer_text": {
+        "headline": "Power makes the long journey as direct current at ±800 kV or more, then returns to AC.",
+        "caption": "With losses as low as 3% per thousand kilometres, gigawatts from remote renewable sites can reach distant population centres."
+      },
+      "description": [
+        "Ultra-High Voltage Direct Current (UHVDC) transmission operates at voltage levels of ±800kV and above, converting AC power to DC for long-distance transport to minimize resistive losses. Sophisticated converter stations at each end manage this AC/DC conversion. These systems can transport gigawatts of power over 3,000 kilometers with losses as low as 3% per thousand kilometers, significantly outperforming traditional AC lines.",
+        "UHVDC addresses the geographic mismatch between renewable energy sources and population centers, making large-scale renewable projects in remote areas economically viable. It also helps mitigate renewable intermittency by enabling power pooling across vast regions and can interconnect asynchronous AC grids, fostering continental-scale energy markets.",
+        "Large-scale UHVDC networks are operational, notably in China, with multiple ±800kV and ±1100kV lines. Global projects are emerging, and subsea UHVDC cables are being developed for offshore wind integration. UHVDC is becoming essential for the energy transition, creating a \"planetary energy web\" for enhanced grid stability and resilience."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1976-12",
+          "event": "Hydro-Québec's research institute IREQ reported laboratory switching-surge and DC-bias flashover tests of line and station insulation for ±600 to ±1200 kV DC, under an EPRI project.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/servlets/purl/7215545",
+            "title": "Bipolar HVDC Transmission System Study Between ±600 kV and ±1200 kV: Insulation Studies (EPRI EL-395)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2006-12",
+          "event": "ABB set up an 800 kV class long-term test circuit at STRI in Ludvika to test transformer and wall bushings, arresters, reactors and other equipment outdoors.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.nsenergybusiness.com/?p=101145",
+            "title": "ABB 800 kV HVDC test site"
           }
         },
         {
           "level": 7,
-          "reached_on": "2009-01",
-          "event": "State Grid puts the 1,000 kV AC Jindongnan-Nanyang-Jingmen UHV demonstration line (about 650 km) into operation between the North and Central China grids.",
-          "confidence": "high",
-          "source": {
-            "url": "https://spectrum.ieee.org/chinas-ambitious-plan-to-build-the-worlds-biggest-supergrid",
-            "title": "China's Ambitious Plan to Build the World's Biggest Supergrid"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2010-07",
-          "event": "The Xiangjiaba-Shanghai +/-800 kV UHVDC line (6.4 GW, 1,907 km) goes into service, the first UHVDC line, with converters from ABB.",
+          "reached_on": "2009-12",
+          "event": "China Southern Power Grid and Siemens put the first pole of the Yunnan-Guangdong ±800 kV link into operation.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Ultra-high-voltage_electricity_transmission_in_China",
-            "title": "Ultra-high-voltage electricity transmission in China"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2019",
-          "event": "China has more than 30,000 km of UHV lines done and 19 of 30 proposed lines; UHV lines moved 161.5 TWh of hydro, wind and solar in 2017.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://spectrum.ieee.org/chinas-ambitious-plan-to-build-the-worlds-biggest-supergrid",
-            "title": "China's Ambitious Plan to Build the World's Biggest Supergrid"
+            "url": "https://www.tdworld.com/overhead-transmission/article/20958443/china-southern-power-grid-puts-worlds-first-800-kv-high-voltage-direct-current-link-into-operation",
+            "title": "China Southern Power Grid puts world's first 800 kV HVDC link into operation"
           }
         }
       ],
