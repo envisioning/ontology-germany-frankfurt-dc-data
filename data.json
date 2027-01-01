@@ -12,7 +12,7 @@
     "latest_read": {
       "sentences": [
         {
-          "text": "Germany's four TSOs ended first-come-first-served queueing in April 2026 and awarded 54 binding offers out of nearly 350 bids in their first maturity cycle, including 12 data centers totaling 5.6 GW.",
+          "text": "Germany's four TSOs ended first-come-first-served queueing in April 2026. In the first maturity round they offered 54 connections to nearly 350 applicants, 12 of them to data centers with 5.6 GW in total.",
           "signal_ids": [
             "sig-20260210-tso-end-windhundprinzip",
             "sig-20260401-amprion-maturity-queue",
@@ -20,7 +20,7 @@
           ]
         },
         {
-          "text": "DE-CIX Frankfurt broke traffic records four times in 2026, climbing to 22.15 Tbps during November's GTA VI launch, while record EUR 23.5 billion German investment drove dedicated 110 kV feeders in Fechenheim and Google's Hanau expansion.",
+          "text": "DE-CIX Frankfurt broke traffic records four times in 2026 and reached 22.15 Tbps in November, the evening before GTA VI came out. Digital Realty got its own 110 kV connection in Fechenheim, and Google started to expand in Hanau.",
           "signal_ids": [
             "sig-20261015-decix-21-47tbps-record",
             "sig-20261119-decix-gta-vi-22-15tbps",
@@ -85,8 +85,6 @@
       "Frankfurt am Main and the Rhine-Main region host Europe's densest cluster of data centers, anchored by the DE-CIX internet exchange. They depend on local power distribution from Mainova and NRM Netzdienste Rhein-Main, high-voltage transmission from Amprion, and strict federal efficiency and waste-heat rules. This map follows how grid limits, HVDC corridors, EnEfG mandates, municipal zoning and hyperscale investments shape compute growth across the hub. It is an independent map from public pages. The organizations on it did not make it or check it.": "Frankfurt am Main und die Region Rhein-Main beherbergen Europas dichtestes Rechenzentrumscluster rund um den Internetknoten DE-CIX. Es hängt von der lokalen Stromverteilung durch Mainova und NRM Netzdienste Rhein-Main, dem Höchstspannungsnetz von Amprion sowie strengen gesetzlichen Effizienz- und Abwärmevorgaben ab. Diese Karte verfolgt, wie Netzengpässe, HGÜ-Korridore, EnEfG-Vorgaben, kommunale Flächensteuerung und Hyperscale-Investitionen das Wachstum der Rechenleistung im Hub prägen. Es handelt sich um eine unabhängige Karte auf Basis öffentlicher Seiten. Die genannten Organisationen haben sie weder erstellt noch geprüft.",
       "This is an independent domain map built from public pages. DE-CIX, Mainova, NRM, Amprion, the City of Frankfurt, Bundesnetzagentur and data center operators did not make, check or approve it.": "Dies ist eine unabhängige Themenkarte auf Basis öffentlicher Seiten. DE-CIX, Mainova, NRM, Amprion, die Stadt Frankfurt, die Bundesnetzagentur und Rechenzentrumsbetreiber haben sie weder erstellt noch geprüft oder freigegeben.",
       "How outside regulatory, grid and market changes connect to Frankfurt data center operators, substations, HVDC lines and municipal heat networks is our reading from published press releases, association statements and regulatory filings.": "Wie externe regulatorische, netzseitige und marktbezogene Entwicklungen mit Frankfurter Rechenzentrumsbetreibern, Umspannwerken, HGÜ-Leitungen und kommunalen Wärmenetzen zusammenhängen, ist unsere Einordnung auf Basis veröffentlichter Pressemitteilungen, Verbandsstellungnahmen und Behördenbeschlüsse.",
-      "Germany's four TSOs ended first-come-first-served queueing in April 2026 and awarded 54 binding offers out of nearly 350 bids in their first maturity cycle, including 12 data centers totaling 5.6 GW.": "Die vier deutschen Übertragungsnetzbetreiber beendeten im April 2026 das Windhundprinzip und vergaben im ersten Reifegradverfahren aus fast 350 Anträgen 54 verbindliche Anschlussangebote, darunter 12 Rechenzentren mit 5,6 GW.",
-      "DE-CIX Frankfurt broke traffic records four times in 2026, climbing to 22.15 Tbps during November's GTA VI launch, while record EUR 23.5 billion German investment drove dedicated 110 kV feeders in Fechenheim and Google's Hanau expansion.": "Der DE-CIX Frankfurt brach 2026 viermal seinen Datenrekord und stieg beim GTA-VI-Start im November auf 22,15 Tbit/s, während Rekordinvestitionen von 23,5 Mrd. Euro eigene 110-kV-Anbindungen in Fechenheim und Googles Ausbau in Hanau antrieben.",
       "Germany's March 2026 National Data Center Strategy targets 2x total capacity and 4x AI compute by 2030, but 56-month average build times and contested static EnEfG PUE rules slow execution.": "Deutschlands Nationale Rechenzentrumsstrategie vom März 2026 zielt bis 2030 auf eine Verdopplung der Gesamtkapazität und Vervierfachung der KI-Rechenleistung, doch 56 Monate Bauzeit und umstrittene statische EnEfG-PUE-Werte bremsen die Umsetzung.",
       "Long-term energy integration advanced as Amprion and TransnetBW celebrated Ultranet's first HVDC power flow in December and Mainova, ABG and Telehouse launched a 1,100-apartment Gallus waste-heat project.": "Die langfristige Energieintegration machte Fortschritte: Amprion und TransnetBW feierten im Dezember den ersten Gleichstromfluss auf Ultranet, während Mainova, ABG und Telehouse ein Abwärmeprojekt für 1.100 Wohnungen im Gallus starteten.",
       "Areas": "Bereiche",
@@ -115,7 +113,7 @@
       "Rhine-Main Spillover Corridors (Hanau, Dietzenbach, Offenbach, Hattersheim)": "Ausweichkorridore Rhein-Main (Hanau, Dietzenbach, Offenbach, Hattersheim)",
       "Outer-ring Hessian municipalities absorbing hyperscale and AI campus expansions as inner-Frankfurt power and land reach saturation.": "Hessische Umlandkommunen, die Hyperscale- und KI-Standorte aufnehmen, da Strom und Flächen im Frankfurter Kerngebiet erschöpft sind.",
       "NRM 110 kV Substations & Urban Distribution Grid": "NRM 110-kV-Umspannwerke & städtisches Verteilnetz",
-      "High-voltage urban substations and underground feeders operated by NRM Netzdienste Rhein-Main serving roughly 660 MW of data center load.": "Städtische Hochspannungsumspannwerke und Erdkabel der NRM Netzdienste Rhein-Main zur Versorgung von rund 660 MW Rechenzentrumslast.",
+      "High-voltage urban substations and underground feeders operated by NRM Netzdienste Rhein-Main that serve the data centers inside the city.": "Städtische Hochspannungsumspannwerke und Erdkabel der NRM Netzdienste Rhein-Main zur Versorgung der Rechenzentren in der Stadt.",
       "Amprion & TransnetBW Ultranet HVDC Corridor (2 GW)": "HGÜ-Korridor Ultranet von Amprion & TransnetBW (2 GW)",
       "Germany's first hybrid AC/DC extra-high-voltage corridor (340 km) carrying 2 GW of wind power past the Rhine-Main corridor from NRW to Baden-Württemberg.": "Deutschlands erste Hybridleitung für Wechsel- und Gleichstrom (340 km), die 2 GW Windstrom von NRW über den Rhein-Main-Raum nach Baden-Württemberg transportiert.",
       "Amprion Rhein-Main-Link Underground HVDC Corridor (8 GW)": "HGÜ-Erdkabelkorridor Rhein-Main-Link von Amprion (8 GW)",
@@ -177,7 +175,7 @@
       "National Data Center Strategy & EU AI Sovereignty Race": "Nationale Rechenzentrumsstrategie & Wettbewerb um EU-KI-Souveränität",
       "Federal roadmap adopted March 2026 to double German data center capacity and quadruple AI compute by 2030 amid intensifying US and Chinese scale competition.": "Im März 2026 beschlossene Bundesstrategie zur Verdopplung der Rechenzentrumskapazität und Vervierfachung der KI-Leistung bis 2030 im globalen Wettbewerb mit den USA und China.",
       "Exhausted Frankfurt urban grid capacity pushes large connections into the 2030s": "Ausgeschöpfte Frankfurter Stadtnetzkapazität verschiebt Großanschlüsse in die 2030er-Jahre",
-      "Data centers already consume roughly 660 MW in Mainova's service area, leaving NRM's urban distribution grid near saturation and forcing new builds into private 110 kV substations or outer Rhine-Main municipalities.": "Rechenzentren beanspruchen im Mainova-Versorgungsgebiet bereits rund 660 MW, wodurch das NRM-Verteilnetz nahe der Sättigung liegt und Neubauten auf eigene 110-kV-Umspannwerke oder Umlandkommunen ausweichen.",
+      "NRM's urban distribution grid is near saturation, forcing new builds into private 110 kV substations or outer Rhine-Main municipalities.": "Das NRM-Verteilnetz liegt nahe der Sättigung, wodurch Neubauten auf eigene 110-kV-Umspannwerke oder Umlandkommunen ausweichen.",
       "EnEfG PUE ceilings, 100% renewable power and waste-heat mandates collide with operational reality": "EnEfG-PUE-Grenzen, 100 % Ökostrom und Abwärmepflichten stoßen auf die Betriebspraxis",
       "Germany's Energy Efficiency Act mandates PUE <=1.2 for new builds, 100% renewable electricity from 2027 and 10–20% waste-heat reuse, while the 2026 EnEfG amendment remains contested by Bitkom and GDA over rigid static PUE metrics.": "Das Energieeffizienzgesetz verlangt PUE <=1,2 für Neubauten, 100 % Ökostrom ab 2027 und 10–20 % Abwärmenutzung, während Bitkom und GDA die starren statischen PUE-Werte der EnEfG-Novelle 2026 kritisieren.",
       "56-month permitting and grid-connection timelines threaten Germany's 2030 AI capacity target": "56 Monate Planungs- und Anschlusszeit gefährden Deutschlands KI-Kapazitätsziel 2030",
@@ -188,8 +186,6 @@
       "Frankfurt's Municipal Heat Plan identifies 951 GWh/year of theoretical server waste heat, but GDA warns that turning it into live residential heating like Mainova-Telehouse's Gallus project requires heat-pump grid power and viable offtake terms.": "Frankfurts kommunale Wärmeplanung beziffert 951 GWh/Jahr theoretisches Server-Abwärmepotenzial, doch die GDA warnt, dass die Umsetzung wie bei Mainova-Telehouse im Gallus Strom für Großwärmepumpen und wirtschaftliche Abnahmeverträge erfordert.",
       "Double German data center capacity and quadruple AI compute by 2030 while defending FLAP-D leadership": "Rechenzentrumskapazität bis 2030 verdoppeln, KI-Leistung vervierfachen und FLAP-D-Spitzenposition sichern",
       "Germany's National Data Center Strategy targets at least 2x total capacity and 4x AI/HPC compute by 2030, anchored by Frankfurt's DE-CIX ecosystem, record EUR 23.5 billion 2026 investment, and HVDC corridors like Ultranet and Rhein-Main-Link.": "Die Nationale Rechenzentrumsstrategie zielt bis 2030 auf mindestens doppelte Gesamtkapazität und vierfache KI-/HPC-Leistung, gestützt auf das Frankfurter DE-CIX-Ökosystem, 23,5 Mrd. Euro Rekordinvestitionen 2026 sowie HGÜ-Korridore wie Ultranet und Rhein-Main-Link.",
-      "Amprion advances 8 GW Rhein-Main-Link underground HVDC corridor targeting Hesse wind-power delivery from 2033": "Amprion treibt 8-GW-HGÜ-Erdkabelkorridor Rhein-Main-Link für Windstromlieferungen nach Hessen ab 2033 voran",
-      "Amprion confirmed planning progress across the ten approval sections of the Rhein-Main-Link (Projects 82–82c), an underground HVDC corridor bringing up to 8 GW of northern wind electricity directly into Frankfurt Rhine-Main from 2033.": "Amprion bestätigte Planungsfortschritte über die zehn Planfeststellungsabschnitte des Rhein-Main-Links (Vorhaben 82–82c), der ab 2033 bis zu 8 GW Windstrom direkt nach Frankfurt/Rhein-Main liefern soll.",
       "AWS launches AWS European Sovereign Cloud in Germany backed by EUR 7.8 billion investment": "AWS startet AWS European Sovereign Cloud in Deutschland mit 7,8 Mrd. Euro Investition",
       "Amazon Web Services opened general availability of its physically and logically independent AWS European Sovereign Cloud in Germany, committing over EUR 7.8 billion to sovereign EU cloud infrastructure.": "Amazon Web Services hat die physisch und logisch unabhängige AWS European Sovereign Cloud in Deutschland allgemein verfügbar gemacht und investiert über 7,8 Mrd. Euro in souveräne EU-Cloud-Infrastruktur.",
       "DE-CIX global traffic hits 79 exabytes in 2025 as Frankfurt climbs to 48 exabytes": "DE-CIX erreicht 79 Exabyte globalen Datenverkehr 2025 – Frankfurt steigt auf 48 Exabyte",
@@ -230,24 +226,17 @@
       "NTT DATA's October 5, 2026 sustainability report reported a 34% reduction in data center carbon emissions while expanding AI infrastructure and feeding excess heat from Frankfurt into municipal heating.": "Im Nachhaltigkeitsbericht vom 5. Oktober 2026 meldete NTT DATA eine Senkung der Rechenzentrums-Emissionen um 34 % bei gleichzeitigem KI-Ausbau und Abwärmeeinspeisung in Frankfurt.",
       "DE-CIX Frankfurt breaks 21 Tbps mark (21.47 Tbps) just 25 days after crossing 20 Tbps": "DE-CIX Frankfurt durchbricht 21-Terabit-Marke (21,47 Tbit/s) nur 25 Tage nach dem 20-Tbit/s-Rekord",
       "On October 14, 2026, UEFA Champions League streaming pushed DE-CIX Frankfurt to 21.47 Tbps (+7% in 25 days) while global DE-CIX throughput exceeded 32.10 Tbps for the first time.": "Am 14. Oktober 2026 trieb UEFA-Champions-League-Streaming den DE-CIX Frankfurt auf 21,47 Tbit/s (+7 % in 25 Tagen), während der globale DE-CIX-Durchsatz erstmals 32,10 Tbit/s überschritt.",
-      "Bitkom reports record EUR 23.5 billion German data center investment in 2026 led by Hesse": "Bitkom meldet Rekordinvestitionen von 23,5 Mrd. Euro in deutsche Rechenzentren 2026 – Hessen bleibt Nr. 1",
-      "Bitkom's November 3, 2026 study reported German data center investments surging 57% to EUR 23.5 billion in 2026, electricity demand climbing to ~23 TWh, and AI/HPC projected to hit 55% of capacity by 2035.": "Die Bitkom-Studie vom 3. November 2026 weist einen Investitionsanstieg um 57 % auf 23,5 Mrd. Euro für 2026 aus, bei rund 23 Mrd. kWh Strombedarf und einem erwarteten KI-/HPC-Anteil von 55 % bis 2035.",
       "Mainova, ABG and Telehouse launch Frankfurt Gallus waste-heat project for 1,100 apartments": "Mainova, ABG und Telehouse starten Abwärmeprojekt im Frankfurter Gallus für 1.100 Wohnungen",
       "Mainova, housing company ABG Frankfurt Holding and Telehouse announced a flagship Gallus district project converting 1,100 apartments to server waste heat (~80 units/year starting autumn 2027).": "Mainova, ABG Frankfurt Holding und Telehouse stellten ein Leuchtturmprojekt im Gallus vor, das schrittweise 1.100 Wohnungen der Friedrich-Ebert-Siedlung ab Herbst 2027 mit Serverabwärme beheizt.",
       "Digital Realty energizes dedicated 110 kV power connection for Digital Park Fechenheim in Frankfurt": "Digital Realty nimmt eigene 110-kV-Stromverbindung für den Digital Park Fechenheim in Frankfurt in Betrieb",
       "Digital Realty brought a dedicated 110 kV underground power connection online on November 17, 2026 to secure long-term high-density capacity for its Digital Park Fechenheim campus in eastern Frankfurt.": "Digital Realty nahm am 17. November 2026 eine eigene 110-kV-Anbindung in Betrieb, um das langfristige Wachstum des Digital Park Fechenheim im Frankfurter Osten abzusichern.",
-      "GTA VI launch drives DE-CIX global traffic to 33.03 Tbps and Frankfurt to 22.15 Tbps": "GTA-VI-Start treibt globalen DE-CIX-Datenverkehr auf 33,03 Tbit/s und Frankfurt auf 22,15 Tbit/s",
-      "The November 18, 2026 launch of GTA VI pushed global DE-CIX traffic to an all-time high of 33.03 Tbps (+25% over early-2026 weekly averages), with DE-CIX Frankfurt hitting 22.15 Tbps.": "Der Start von GTA VI am 18. November 2026 ließ den weltweiten DE-CIX-Verkehr auf den Rekordwert von 33,03 Tbit/s steigen (+25 % gegenüber dem Jahresbeginn), mit 22,15 Tbit/s am DE-CIX Frankfurt.",
       "Amprion and TransnetBW celebrate first HVDC power flow on 2 GW Ultranet corridor": "Amprion und TransnetBW feiern ersten Gleichstromfluss auf dem 2-GW-HGÜ-Korridor Ultranet",
       "On December 4, 2026, Amprion and TransnetBW inaugurated the first direct-current power flow on Ultranet, Germany's first hybrid AC/DC extra-high-voltage corridor running from NRW past Rhine-Main to Baden-Württemberg.": "Am 4. Dezember 2026 feierten Amprion und TransnetBW den ersten Gleichstromfluss auf Ultranet, Deutschlands erstem Hybrid-Gleichstromkorridor von NRW über den Rhein-Main-Raum nach Baden-Württemberg.",
       "Bitkom study finds building a data center in Germany takes an average of 56 months": "Bitkom-Studie: Bau eines Rechenzentrums in Deutschland dauert im Schnitt 56 Monate",
       "Bitkom's December 14, 2026 study revealed that planning, permitting, grid connection and construction of a new German data center now average 56 months—nearly five years—slowing AI capacity delivery.": "Laut Bitkom-Studie vom 14. Dezember 2026 vergehen in Deutschland von der Standortsuche über Genehmigung und Netzanschluss bis zur Inbetriebnahme im Durchschnitt 56 Monate – fast fünf Jahre.",
-      "German TSOs award 54 grid connections in first maturity-based cycle including 12 data centers": "Deutsche ÜNB vergeben 54 Netzanschlüsse im ersten Reifegradverfahren – darunter 12 Rechenzentren",
-      "In the first completed cycle of Germany's TSO maturity-based allocation (nearly 350 requests), TSOs awarded 54 binding extra-high-voltage offers: 35 large batteries (12.4 GW) and 12 data centers (5.6 GW).": "Im ersten abgeschlossenen Zyklus des ÜNB-Reifegradverfahrens (fast 350 Anträge) vergaben die Netzbetreiber 54 verbindliche Angebote: 35 für Großbatteriespeicher (12,4 GW) und 12 für Rechenzentren (5,6 GW).",
       "Our reading: TSO maturity gates replace first-come-first-served as Frankfurt hits a power wall": "Unsere Einordnung: ÜNB-Reifegradprüfungen ersetzen das Windhundprinzip, während Frankfurt an Stromgrenzen stößt",
       "With urban distribution headroom in Frankfurt nearly exhausted, Germany's four TSOs ended chronological queueing in April 2026 and awarded just 54 first-cycle offers (including 12 data centers) out of nearly 350 bids, while BNetzA's AgNes tariff reform and the Cabinet's Netzpaket reshape large-load access.": "Da das Frankfurter Verteilnetz weitgehend ausgelastet ist, beendeten die vier ÜNB im April 2026 das Windhundprinzip und vergaben im ersten Zyklus nur 54 Angebote (darunter 12 Rechenzentren) aus fast 350 Anträgen, während AgNes und Netzpaket den Großverbraucherzugang neu ordnen.",
       "Our reading: DE-CIX Frankfurt leaps from 18.7 to 22.15 Tbps in one year on streaming, gaming and AI": "Unsere Einordnung: DE-CIX Frankfurt springt in einem Jahr von 18,7 auf 22,15 Tbit/s durch Streaming, Gaming und KI",
-      "DE-CIX Frankfurt shattered records in rapid succession—48 exabytes in 2025, 19.636 Tbps during the July World Cup, 21.47 Tbps in October and 22.15 Tbps during November's GTA VI launch—reinforcing the network gravity that keeps customers anchored in Rhine-Main despite power scarcity.": "Der DE-CIX Frankfurt brach Rekorde in immer kürzeren Abständen – 48 Exabyte 2025, 19,636 Tbit/s zur WM im Juli, 21,47 Tbit/s im Oktober und 22,15 Tbit/s zum GTA-VI-Start im November – und stärkt die Sogwirkung des Standorts Rhein-Main trotz knapper Stromnetze.",
       "Our reading: Germany's 2030 AI compute ambitions collide with EnEfG PUE rules and 56-month build times": "Unsere Einordnung: Deutschlands KI-Ausbauziele 2030 treffen auf EnEfG-PUE-Regeln und 56 Monate Bauzeit",
       "Germany's March 2026 National Data Center Strategy targets 2x total capacity and 4x AI compute by 2030 backed by EUR 23.5 billion in 2026 investment, yet 56-month permitting cycles and contested static EnEfG PUE rules risk slowing execution.": "Die Nationale Rechenzentrumsstrategie vom März 2026 zielt bis 2030 auf doppelte Gesamtkapazität und vierfache KI-Leistung bei 23,5 Mrd. Euro Investitionen 2026, doch 56 Monate Genehmigungs- und Bauzeit sowie umstrittene statische PUE-Vorgaben bremsen die Umsetzung.",
       "Our reading: Frankfurt waste-heat reuse moves from municipal planning models to live housing contracts": "Unsere Einordnung: Frankfurter Rechenzentrumsabwärme wechselt vom Planungsmodell in konkrete Wohnquartier-Verträge",
@@ -290,24 +279,17 @@
       "Ultranet's December 2026 first DC flow and operator-built 110 kV feeders defend Frankfurt's near-term FLAP-D lead alongside DE-CIX's 22.15 Tbps peering gravity, while Amprion's 8 GW Rhein-Main-Link (from 2033) promises a long-term northern-wind transmission bypass—leaving a 2027-2032 bridge constraint.": "Der erste DC-Stromfluss auf Ultranet im Dezember 2026 und betreiberfinanzierte 110-kV-Anbindungen sichern Frankfurts kurzfristige FLAP-D-Spitzenstellung neben 22,15 Tbps am DE-CIX, während Amprions 8-GW-Rhein-Main-Link (ab 2033) langfristig Nordwind nach Hessen bringt—dazwischen bleibt 2027-2032 eine Übergangsengpassphase.",
       "Approval or legal challenges delay any of Rhein-Main-Link's ten sections past 2035, pushing multi-GW AI training clusters permanently out of Hesse.": "Genehmigungs- oder Klageverfahren verzögern Abschnitte des Rhein-Main-Links über 2035 hinaus, sodass Multi-GW-KI-Cluster dauerhaft außerhalb Hessens entstehen.",
       "Multiple operators replicate Digital Realty's dedicated 110 kV model across Rhine-Main, unlocking >500 MW of urban capacity before 2030.": "Mehrere Betreiber replizieren Digital Realtys 110-kV-Modell im Rhein-Main-Gebiet und erschließen vor 2030 über 500 MW zusätzliche Stadtkapazität.",
-      "Shifts the TSO maturity queue from theoretical rationing to concrete megawatts, proving 12 ready data centers can win 5.6 GW while filtering out ~85% of speculative bids.": "Macht aus dem ÜNB-Reifegradverfahren statt bloßer Rationierung reale Megawatt: 12 baureife Rechenzentren sichern sich 5,6 GW, während rund 85 % unfertiger Anträge herausgefiltert werden.",
       "Quantifies Germany's delivery bottleneck at 56 months (~36 months pre-construction), showing permitting speed—not capital—is the binding constraint on 2030 AI targets.": "Beziffert Deutschlands Lieferengpass auf 56 Monate (~36 Monate Vorlauf) und zeigt, dass Genehmigungstempo—nicht Kapital—die 2030-KI-Ziele begrenzt.",
       "Moves Germany's north-south HVDC backbone from multi-year construction risk to live DC power flow, reinforcing Rhine-Main's long-term renewable supply.": "Überführt Deutschlands Nord-Süd-HGÜ-Rückgrat vom mehrjährigen Baurisiko in den realen Gleichstrombetrieb und stärkt die grüne Versorgung im Rhein-Main-Gebiet.",
-      "Confirms Frankfurt's interconnection gravity keeps accelerating—hitting 22.15 Tbps under a 25% global surge—making latency-sensitive workloads hard to relocate.": "Bestätigt, dass Frankfurts Peering-Sogkraft mit 22,15 Tbps bei +25 % globalem Traffic weiter wächst und latenzkritische Workloads schwer abwanderbar macht.",
-      "Proves that well-capitalized operators can bypass congested urban distribution feeders by funding dedicated 110 kV underground connections directly.": "Belegt, dass kapitalstarke Betreiber überlastete städtische Verteilnetze umgehen können, indem sie eigene 110-kV-Erdkabelanschlüsse direkt finanzieren.",
-      "Establishes an explicit 2033 horizon for 8 GW of northern wind power into Hesse, framing 2027-2032 as a finite transmission bridge rather than permanent stagnation.": "Setzt mit 2033 einen klaren Zeithorizont für 8 GW Nordwind nach Hessen und macht 2027-2032 zu einer begrenzten Überbrückungsphase statt dauerhafter Stagnation.",
+      "An operator with a 110 kV connection of its own can secure power for a whole campus.": "Ein Betreiber mit eigenem 110-kV-Anschluss kann den Strom für einen ganzen Campus sichern.",
       "Upgrades Frankfurt data center waste heat from EnEfG compliance headache to an executable urban blueprint covering 1,100 Gallus apartments.": "Wertet Frankfurter Rechenzentrums-Abwärme vom EnEfG-Compliance-Problem zu einer umsetzbaren Blaupause für 1.100 Wohnungen im Gallus auf.",
-      "Updates capital expectations upward—EUR 23.5B in 2026 (+57% YoY)—confirming investor demand is surging faster than Germany's grid and permitting capacity.": "Hebt die Kapitalerwartung mit 23,5 Mrd. EUR in 2026 (+57 % ggü. Vorjahr) deutlich an und zeigt, dass Investoren schneller zulegen als Netze und Genehmigungen.",
+      "Bitkom expects EUR 23.5 billion of investment in 2026, 57% more than in 2025.": "Bitkom erwartet für 2026 Investitionen von 23,5 Milliarden Euro, 57 % mehr als 2025.",
       "Reopens the legislative path to fix Germany's rigid static PUE ceilings after the June Cabinet draft failed to adopt load-dependent curves.": "Öffnet wieder den Gesetzgebungsweg zur Korrektur starrer PUE-Grenzen, nachdem der Kabinettsentwurf vom Juni lastabhängige Kurven verfehlt hatte.",
-      "Confirms a structural split in Rhine-Main: inner Frankfurt stays Europe's top interconnection hub while new multi-MW builds spill into surrounding Hessian towns.": "Bestätigt die strukturelle Zweiteilung im Rhein-Main-Gebiet: Die Frankfurter Innenstadt bleibt Europas Peering-Zentrum, während neue Multi-MW-Bauten ins Umland ausweichen.",
+      "Frankfurt stays Europe's top hub for connections, while scarce power and long waits limit growth in the inner city.": "Frankfurt bleibt Europas wichtigster Knoten für Verbindungen, während knapper Strom und lange Wartezeiten das Wachstum in der Innenstadt begrenzen.",
       "Signals federal codification of synchronized grid-and-load buildout, tightening connection reservation discipline while formalizing cable pooling and shared substations.": "Signalisiert die gesetzliche Verankerung eines synchronisierten Netz- und Lastausbaus mit strengerer Reservierungsdisziplin sowie klaren Regeln für Cable Pooling und geteilte Umspannwerke.",
       "Introduces locational congestion pricing into German grid-fee reform, raising the risk of higher operating costs for inflexible loads inside saturated Frankfurt.": "Bringt engpassbezogene Preissignale in die deutsche Netzentgeltreform und erhöht das Kostenrisiko für unflexible Lasten im überlasteten Frankfurt.",
       "AI halls need liquid at the chip. It also gives warmer waste heat, which district heating can use more easily than warm air.": "KI-Hallen brauchen Flüssigkeit direkt am Chip. Sie liefert auch wärmere Abwärme, die ein Fernwärmenetz leichter nutzen kann als warme Luft.",
       "Banks and public bodies ask who controls the cloud they use. AWS answers with a separate European cloud in Germany.": "Banken und Behörden fragen, wer die genutzte Cloud kontrolliert. AWS antwortet mit einer getrennten europäischen Cloud in Deutschland.",
-      "Power made on site could bridge the wait for a grid connection. Most units run on natural gas today, so it does not solve the renewable power rule.": "Strom vom eigenen Gelände könnte die Wartezeit auf den Netzanschluss überbrücken. Die meisten Anlagen laufen heute mit Erdgas und lösen die Pflicht zu erneuerbarem Strom daher nicht.",
-      "A superconducting cable carries far more power in a narrow trench, which would matter under a dense city. Essen ran one in its city grid.": "Ein supraleitendes Kabel überträgt in einem schmalen Graben weit mehr Leistung, was unter einer dichten Stadt zählen würde. Essen hat eines im Stadtnetz betrieben.",
-      "New conductors on existing towers can carry more power without a new route.": "Neue Leiterseile auf bestehenden Masten können mehr Strom übertragen, ohne neue Trasse.",
-      "Very dense racks may need direct current at 800 volts, which would change the electrical design of new halls.": "Sehr dichte Racks könnten Gleichstrom mit 800 Volt brauchen. Das würde die elektrische Planung neuer Hallen ändern.",
       "AI work that can slow down when the grid is full would fit network charges that put a price on scarce capacity.": "KI-Rechenlast, die bei vollem Netz drosselt, würde zu Netzentgelten passen, die knapper Kapazität einen Preis geben.",
       "NTT DATA reports 34% lower data center emissions while it grows for AI. The figure is its own.": "NTT DATA meldet 34 % weniger Emissionen seiner Rechenzentren bei gleichzeitigem Wachstum für KI. Die Zahl stammt vom Unternehmen selbst.",
       "A new Frankfurt record came within weeks of the last one. That suggests companies will keep needing more peering ports.": "Ein neuer Frankfurter Rekord folgte nur Wochen auf den letzten. Das spricht dafür, dass Unternehmen weiter mehr Peering-Ports brauchen.",
@@ -316,13 +298,83 @@
       "AWS puts EUR 7.8 billion into a separate European cloud in Germany. Banks and public agencies get a new option to compare, which could pull regulated work to German sites.": "AWS steckt 7,8 Milliarden Euro in eine getrennte europäische Cloud in Deutschland. Banken und Behörden erhalten eine neue Vergleichsoption, die regulierte Arbeitslasten an deutsche Standorte ziehen könnte.",
       "Peak traffic in Frankfurt has nearly doubled in five years. That suggests demand for neutral interconnection keeps growing.": "Der Spitzenverkehr in Frankfurt hat sich in fünf Jahren fast verdoppelt. Das spricht für eine weiter wachsende Nachfrage nach neutraler Zusammenschaltung.",
       "A data center takes 56 months on average from first plan to start. What is not yet planned today will hardly run by 2030.": "Von der ersten Planung bis zum Start dauert ein Rechenzentrum im Schnitt 56 Monate. Was heute noch nicht geplant ist, wird bis 2030 kaum laufen.",
-      "Investment of EUR 23.5 billion in 2026, up 57%, keeps money flowing to Hesse, which the industry body ranks first in Germany.": "Investitionen von 23,5 Milliarden Euro im Jahr 2026, ein Plus von 57 %, lassen weiter Geld nach Hessen fließen, das der Verband in Deutschland auf Platz 1 sieht.",
       "Google's groundbreaking in Hanau shows that large builders also choose Rhine-Main towns outside Frankfurt.": "Der Spatenstich von Google in Hanau zeigt, dass große Bauherren auch Rhein-Main-Städte außerhalb Frankfurts wählen.",
       "A dedicated 110 kV connection now serves Digital Park Fechenheim. A campus with its own high-voltage feed can still grow inside Frankfurt.": "Ein eigener 110-kV-Anschluss versorgt jetzt den Digital Park Fechenheim. Ein Campus mit eigener Hochspannungsversorgung kann in Frankfurt noch wachsen.",
-      "Frankfurt carried 22.15 Tbps on the day of a large game release. One event says little about lasting demand.": "Frankfurt übertrug am Tag einer großen Spieleveröffentlichung 22,15 Tbit/s. Ein einzelnes Ereignis sagt wenig über dauerhafte Nachfrage.",
       "Server heat is to warm 1,100 flats in the Gallus district by 2040. Other landlords and operators get an example to copy.": "Serverwärme soll bis 2040 1.100 Wohnungen im Gallus heizen. Andere Vermieter und Betreiber erhalten ein Beispiel zum Nachmachen.",
       "Twelve of the 54 connection offers went to data centers and 35 to large batteries. Data centers now compete with batteries for the same grid room.": "Zwölf der 54 Anschlusszusagen gingen an Rechenzentren und 35 an große Batterien. Rechenzentren konkurrieren nun mit Batterien um denselben Platz im Netz.",
-      "Power flows on Germany's first direct-current corridor. Once it runs fully, more power can move between north and south past the crowded grid.": "Auf Deutschlands erstem Gleichstrom-Korridor fließt Strom. Wenn er voll läuft, kann mehr Strom zwischen Nord und Süd am überlasteten Netz vorbei fließen."
+      "Power flows on Germany's first direct-current corridor. Once it runs fully, more power can move between north and south past the crowded grid.": "Auf Deutschlands erstem Gleichstrom-Korridor fließt Strom. Wenn er voll läuft, kann mehr Strom zwischen Nord und Süd am überlasteten Netz vorbei fließen.",
+      "Bitkom counts on a record EUR 23.5 billion for German data centers in 2026, with Hesse the largest hub": "Bitkom rechnet 2026 mit dem Rekord von 23,5 Milliarden Euro für deutsche Rechenzentren, Hessen ist der größte Standort",
+      "Bitkom expects German data center investment to rise 57% to EUR 23.5 billion in 2026 and power demand to reach about 23 TWh. Hesse has the most IT capacity of all states.": "Bitkom erwartet für 2026 Investitionen von 23,5 Milliarden Euro in deutsche Rechenzentren, ein Plus von 57 Prozent, und einen Strombedarf von rund 23 TWh. Hessen hat die größte IT-Leistung aller Länder.",
+      "The Rhein-Main-Link should bring up to 8 GW of wind power to Hesse from 2033": "Der Rhein-Main-Link soll ab 2033 bis zu 8 GW Windstrom nach Hessen bringen",
+      "The Rhein-Main-Link is split into ten sections for approval. It should bring up to 8 GW of wind power to Hesse, and Amprion expects this from 2033.": "Der Rhein-Main-Link ist für die Genehmigung in zehn Abschnitte geteilt. Er soll bis zu 8 GW Windstrom nach Hessen bringen, laut Amprion voraussichtlich ab 2033.",
+      "Traffic before the GTA VI release reaches 33.03 Tbps at DE-CIX, 22.15 Tbps of it in Frankfurt": "Vor dem Start von GTA VI erreicht der Verkehr bei DE-CIX 33,03 Tbit/s, davon 22,15 Tbit/s in Frankfurt",
+      "DE-CIX measured a global peak of 33.03 Tbps on 18 November 2026, the evening before GTA VI came out. Frankfurt reached 22.15 Tbps.": "DE-CIX maß am 18. November 2026, am Abend vor dem Start von GTA VI, weltweit einen Spitzenwert von 33,03 Tbit/s. Frankfurt erreichte 22,15 Tbit/s.",
+      "German grid operators offer 54 connections in the first maturity round, 12 of them to data centers": "Netzbetreiber bieten in der ersten Reifegradrunde 54 Anschlüsse an, 12 davon für Rechenzentren",
+      "In the first round that ranks projects by maturity, the German transmission operators offered 54 grid connections: 35 to large batteries (12.4 GW) and 12 to data centers (5.6 GW). Nearly 350 projects had applied.": "In der ersten Runde des Reifegradverfahrens boten die Übertragungsnetzbetreiber 54 Netzanschlüsse an: 35 für Großbatterien (12,4 GW) und 12 für Rechenzentren (5,6 GW). Fast 350 Projekte hatten sich beworben.",
+      "New AI halls in Frankfurt must fit more computing behind a grid connection that will not grow before the 2030s. Direct current at 800 volts loses less power on the way to the racks.": "Neue KI-Hallen in Frankfurt müssen mehr Rechenleistung hinter einem Netzanschluss unterbringen, der vor den 2030er-Jahren nicht wächst. Gleichstrom mit 800 Volt verliert auf dem Weg zu den Racks weniger Energie.",
+      "The Rhein-Main-Link comes in 2033 at the earliest, and Frankfurt is short of power now. New conductors on the towers Amprion already has could carry more before then.": "Der Rhein-Main-Link kommt frühestens 2033, und Frankfurt fehlt schon heute Strom. Neue Leiterseile auf den bestehenden Masten von Amprion könnten vorher mehr übertragen.",
+      "Ultranet and the Rhein-Main-Link will feed the region through large converter stations. With grid-forming control, those stations help to hold the voltage steady for the data centers.": "Ultranet und der Rhein-Main-Link versorgen die Region künftig über große Konverterstationen. Mit netzbildender Regelung helfen diese Stationen, die Spannung für die Rechenzentren stabil zu halten.",
+      "Digital Realty's campus in Fechenheim has its own 110 kV connection. With batteries and clean backup power, a campus like this could ask less of NRM's grid at peak hours.": "Der Campus von Digital Realty in Fechenheim hat einen eigenen 110-kV-Anschluss. Mit Batterien und sauberer Notstromversorgung könnte ein solcher Campus das Netz der NRM zu Spitzenzeiten entlasten.",
+      "NRM's city grid is nearly full, so a campus in Frankfurt could make its own power while it waits for a connection. Most units run on natural gas, which does not meet the renewable power rule in the EnEfG.": "Das Stadtnetz der NRM ist fast voll. Ein Campus in Frankfurt könnte eigenen Strom erzeugen, während er auf den Anschluss wartet. Die meisten Anlagen laufen mit Erdgas und erfüllen die Ökostromvorgabe des EnEfG nicht.",
+      "NRM has to bring more power to data centers under the streets of Frankfurt. A superconducting cable carries far more in a narrow trench. Essen ran one in its city grid.": "Die NRM muss mehr Strom unter den Straßen Frankfurts zu den Rechenzentren bringen. Ein supraleitendes Kabel überträgt in einem schmalen Graben weit mehr. In Essen lief eines im Stadtnetz.",
+      "Multi-hour utility-scale battery storage competing alongside data centers in Germany's TSO maturity queues (12.4 GW awarded in cycle 1) and stabilizing renewable supply.": "Großbatterien mit mehreren Stunden Speicher stehen neben Rechenzentren in der Reifegradrunde der Netzbetreiber (12,4 GW in Runde 1) und gleichen erneuerbaren Strom aus.",
+      "Large-scale heat pumps upgrade 30–40°C data center exhaust to 90°C+ municipal district heating, enabling compliance with Germany's EnEfG 10–20% waste-heat reuse mandates.": "Große Wärmepumpen heben die 30 bis 40 °C warme Abluft von Rechenzentren auf über 90 °C für die Fernwärme. So lassen sich die Abwärmequoten des EnEfG von 10 bis 20 Prozent erfüllen.",
+      "Flexible grid-connection agreements and peak-shaving dispatch allow Mainova NRM to onboard new Rhein-Main campuses faster despite 110 kV substation bottlenecks.": "Flexible Netzanschlussverträge und das Kappen von Lastspitzen helfen der NRM von Mainova, neue Standorte trotz knapper 110-kV-Umspannwerke schneller anzuschließen.",
+      "High-voltage direct-current north-south corridors such as Amprion's 2 GW Ultranet and 8 GW Rhein-Main-Link bringing northern wind power to Hesse.": "Gleichstromtrassen wie Ultranet (2 GW) und der Rhein-Main-Link (8 GW) von Amprion bringen Windstrom aus dem Norden nach Hessen.",
+      "Real-time congestion simulation and nodal capacity modeling supporting TSO maturity-based connection scoring and NRM urban load forecasting.": "Simuliert Engpässe in Echtzeit und die freie Kapazität je Netzknoten, als Hilfe für das Reifegradverfahren der Netzbetreiber und die Lastprognose der NRM.",
+      "High-density GPU halls, direct-to-chip liquid cooling and high-efficiency power distribution scaling across Frankfurt and Hanau AI campuses.": "GPU-Hallen mit hoher Dichte, direkte Flüssigkühlung der Chips und effiziente Stromverteilung an den KI-Standorten in Frankfurt und Hanau.",
+      "Real-time thermal monitoring unlocks additional transfer capacity on Amprion's 380 kV feeders into Frankfurt ahead of the Rhein-Main-Link HVDC corridor.": "Temperaturmessung in Echtzeit schafft mehr Übertragungskapazität auf den 380-kV-Leitungen von Amprion nach Frankfurt, noch vor dem Rhein-Main-Link.",
+      "Mainova and Telehouse begin first server waste-heat deliveries in Frankfurt Gallus": "Mainova und Telehouse liefern erstmals Serverabwärme ins Frankfurter Gallus",
+      "Flagship urban proof-of-concept feeding Telehouse server waste heat into 1,100 apartments of ABG's Friedrich-Ebert-Siedlung.": "Vorzeigeprojekt in der Stadt: Abwärme der Telehouse-Server für 1.100 Wohnungen der ABG in der Friedrich-Ebert-Siedlung.",
+      "EnEfG existing-facility PUE ceiling and 15% new-build waste-heat threshold take effect": "PUE-Obergrenze für bestehende Anlagen und 15 Prozent Abwärme für Neubauten nach EnEfG treten in Kraft",
+      "Tests whether legacy Frankfurt colocation halls can meet statutory PUE limits and whether new builds secure bankable waste-heat offtake contracts.": "Zeigt, ob alte Colocation-Hallen in Frankfurt die gesetzlichen PUE-Grenzen schaffen und ob Neubauten verlässliche Abnehmer für ihre Abwärme finden.",
+      "EnEfG 100% renewable electricity balance-sheet mandate takes effect": "Pflicht zu 100 Prozent bilanziell erneuerbarem Strom nach EnEfG tritt in Kraft",
+      "Requires all German data centers >= 300 kW to cover 100% of annual electricity consumption with renewable energy unless modified by final EnEfG legislation.": "Alle deutschen Rechenzentren ab 300 kW müssen ihren Jahresverbrauch zu 100 Prozent mit erneuerbarem Strom decken, sofern die Novelle des EnEfG das nicht ändert.",
+      "Amprion targets commissioning of 8 GW Rhein-Main-Link underground HVDC corridor": "Amprion will den Rhein-Main-Link in Betrieb nehmen, eine Gleichstrom-Erdkabeltrasse mit 8 GW",
+      "Delivers up to 8 GW of northern wind electricity directly into Hesse, providing structural transmission relief for Frankfurt's data center and industrial cluster.": "Bringt bis zu 8 GW Windstrom aus dem Norden direkt nach Hessen und entlastet das Netz für Rechenzentren und Industrie in Frankfurt.",
+      "EnEfG waste-heat reuse mandate steps up to 20% for newly commissioned data centers": "Die Abwärmequote des EnEfG steigt für neue Rechenzentren auf 20 Prozent",
+      "Raises the statutory Energy Reuse Factor threshold for new builds, increasing site-selection pressure around district-heating networks.": "Hebt die gesetzliche Quote für genutzte Abwärme bei Neubauten an und macht Standorte an Fernwärmenetzen wichtiger.",
+      "National Data Center Strategy 2030 checkpoint: 2x total capacity and 4x AI compute": "Zwischenstand 2030 der Nationalen Rechenzentrumsstrategie: doppelte Kapazität, vierfache KI-Leistung",
+      "Measures whether Germany closes its permitting and grid gap to reach ~6 GW total capacity alongside stricter 2030 EnEfG efficiency targets.": "Misst, ob Deutschland die Lücke bei Genehmigungen und Netz schließt und rund 6 GW erreicht, während ab 2030 strengere Effizienzziele des EnEfG gelten.",
+      "Mid-2030s horizon for major new high-performance urban grid connections in Frankfurt": "Mitte der 2030er-Jahre: Horizont für große neue Netzanschlüsse im Frankfurter Stadtgebiet",
+      "Mainova and NRM warn that large-scale new urban distribution connections in Frankfurt city limits face multi-year lead times extending into the mid-2030s.": "Mainova und NRM warnen, dass große neue Anschlüsse im Stadtgebiet mehrere Jahre brauchen, bis in die Mitte der 2030er-Jahre.",
+      "DE-CIX Frankfurt peak traffic": "Spitzenverkehr am DE-CIX Frankfurt",
+      "DE-CIX Frankfurt peak traffic (Tbps)": "Spitzenverkehr am DE-CIX Frankfurt (Tbit/s)",
+      "German data center electricity consumption": "Stromverbrauch der deutschen Rechenzentren",
+      "German data center electricity consumption (TWh)": "Stromverbrauch der deutschen Rechenzentren (TWh)",
+      "Frankfurt colocation & IT capacity": "Colocation- und IT-Leistung in Frankfurt",
+      "Frankfurt data center IT capacity (MW)": "IT-Leistung der Frankfurter Rechenzentren (MW)",
+      "DE-CIX global annual data volume": "Weltweites Datenvolumen des DE-CIX pro Jahr",
+      "DE-CIX annual data volume (Exabytes)": "Datenvolumen des DE-CIX pro Jahr (Exabyte)",
+      "Germany total installed data center IT capacity": "Installierte IT-Leistung aller deutschen Rechenzentren",
+      "Germany & Frankfurt capacity benchmarks (MW)": "Leistung in Deutschland und Frankfurt im Vergleich (MW)",
+      "Germany cloud data center IT capacity": "IT-Leistung der deutschen Cloud-Rechenzentren",
+      "Frankfurt data center vacancy rate": "Leerstand in Frankfurter Rechenzentren",
+      "Frankfurt market tightness (%)": "Leerstand am Frankfurter Markt (%)",
+      "AI/HPC share of German data center capacity": "Anteil von KI und HPC an der Leistung deutscher Rechenzentren",
+      "Germany AI/HPC capacity share (%)": "Anteil von KI und HPC in Deutschland (%)",
+      "Annual German data center investment": "Jährliche Investitionen in deutsche Rechenzentren",
+      "Germany data center investment (billion EUR)": "Investitionen in Rechenzentren in Deutschland (Mrd. EUR)",
+      "Average time to plan, permit and build a German data center": "Durchschnittliche Zeit für Planung, Genehmigung und Bau eines deutschen Rechenzentrums",
+      "German permitting & build timeline (months)": "Dauer von Genehmigung und Bau in Deutschland (Monate)",
+      "Frankfurt Municipal Heat Plan data center waste-heat potential": "Abwärmepotenzial der Rechenzentren im Frankfurter Wärmeplan",
+      "Frankfurt waste-heat potential (GWh/year)": "Abwärmepotenzial in Frankfurt (GWh pro Jahr)",
+      "German TSO maturity cycle 1 data center grid offers (12 projects)": "Netzangebote für Rechenzentren in Reifegradrunde 1 (12 Projekte)",
+      "German TSO HVDC & grid queue capacity (GW)": "Gleichstromtrassen und Netzanschlüsse der Übertragungsnetzbetreiber (GW)",
+      "Amprion Rhein-Main-Link planned HVDC capacity into Hesse": "Geplante Leistung des Rhein-Main-Link von Amprion nach Hessen",
+      "Tbps": "Tbit/s",
+      "billion EUR": "Mrd. EUR",
+      "months": "Monate",
+      "GWh/year": "GWh pro Jahr",
+      "Bitkom expects EUR 23.5 billion for Germany in 2026, up 57%. Hesse has the most IT capacity, so much of the pressure on power lands around Frankfurt.": "Bitkom erwartet 2026 für Deutschland 23,5 Milliarden Euro, ein Plus von 57 Prozent. Hessen hat die größte IT-Leistung, daher trifft der Strombedarf vor allem den Raum Frankfurt.",
+      "Germany's four TSOs ended first-come-first-served queueing in April 2026. In the first maturity round they offered 54 connections to nearly 350 applicants, 12 of them to data centers with 5.6 GW in total.": "Die vier deutschen Übertragungsnetzbetreiber gaben das Windhundprinzip im April 2026 auf. In der ersten Reifegradrunde boten sie bei fast 350 Bewerbungen 54 Anschlüsse an, 12 davon für Rechenzentren mit zusammen 5,6 GW.",
+      "DE-CIX Frankfurt broke traffic records four times in 2026 and reached 22.15 Tbps in November, the evening before GTA VI came out. Digital Realty got its own 110 kV connection in Fechenheim, and Google started to expand in Hanau.": "DE-CIX Frankfurt brach 2026 viermal den Verkehrsrekord und erreichte im November 22,15 Tbit/s, am Abend vor dem Start von GTA VI. Digital Realty bekam in Fechenheim einen eigenen 110-kV-Anschluss, und Google begann den Ausbau in Hanau.",
+      "Amprion now names 2033 for 8 GW of northern wind power to Hesse. Until then Frankfurt has to work with the grid it has.": "Amprion nennt nun 2033 für 8 GW Windstrom aus dem Norden nach Hessen. Bis dahin muss Frankfurt mit dem vorhandenen Netz auskommen.",
+      "Frankfurt carried 22.15 Tbps on the evening before a large game release. One event says little about lasting demand.": "Frankfurt trug 22,15 Tbit/s am Abend vor dem Start eines großen Spiels. Ein Ereignis sagt wenig über die dauerhafte Nachfrage.",
+      "The peak in Frankfurt rose from 21.47 Tbps in October to 22.15 Tbps in November.": "Der Spitzenwert in Frankfurt stieg von 21,47 Tbit/s im Oktober auf 22,15 Tbit/s im November.",
+      "DE-CIX Frankfurt has to plan for peaks above 22 Tbps.": "DE-CIX Frankfurt muss mit Spitzen über 22 Tbit/s planen.",
+      "DE-CIX Frankfurt moved 48 exabytes in 2025. In 2026 its peak reached 19.636 Tbps during the World Cup in July, 21.47 Tbps in October and 22.15 Tbps in November, the evening before GTA VI came out. Customers stay close to the exchange although power is scarce.": "DE-CIX Frankfurt übertrug 2025 48 Exabyte. 2026 erreichte der Spitzenwert 19,636 Tbit/s während der WM im Juli, 21,47 Tbit/s im Oktober und 22,15 Tbit/s im November, am Abend vor dem Start von GTA VI. Kunden bleiben nah am Knoten, obwohl Strom knapp ist.",
+      "Data centers got 12 of the 54 offers, with 5.6 GW. Most of the nearly 350 applicants got none in this round.": "Rechenzentren erhielten 12 der 54 Angebote mit zusammen 5,6 GW. Die meisten der fast 350 Bewerber gingen in dieser Runde leer aus."
     }
   },
   "company_map": {
@@ -494,7 +546,7 @@
         "class": "resource",
         "type": "infrastructure",
         "title": "NRM 110 kV Substations & Urban Distribution Grid",
-        "summary": "High-voltage urban substations and underground feeders operated by NRM Netzdienste Rhein-Main serving roughly 660 MW of data center load.",
+        "summary": "High-voltage urban substations and underground feeders operated by NRM Netzdienste Rhein-Main that serve the data centers inside the city.",
         "part_of": "dept-mainova-nrm",
         "visibility": "public",
         "verified_date": "2026-12-26",
@@ -1515,10 +1567,9 @@
       ],
       "sources": [
         {
-          "type": "sitemap",
+          "type": "feed",
           "name": "Bitkom Press",
-          "url": "https://www.bitkom.org/sitemap.xml",
-          "include": "/Presse/Presseinformation/."
+          "url": "https://www.bitkom.org/rss"
         },
         {
           "type": "search",
@@ -1770,12 +1821,12 @@
       "metric": "decix_frankfurt_peak_tbps",
       "label": "DE-CIX Frankfurt peak traffic",
       "group": "DE-CIX Frankfurt peak traffic (Tbps)",
-      "value": 10.3,
+      "value": 10,
       "status": "actual",
       "unit": "Tbps",
       "node_id": "dept-decix-ix",
       "as_of": "2020-11-03",
-      "source": "https://www.de-cix.net/en/about-de-cix/news/2022-traffic-round-up",
+      "source": "https://www.de-cix.net/en/about-de-cix/media/press-releases/breaking-through-the-stratosphere-frankfurt-internet-exchange-de-cix-beats-own-record-with-10-terabits-per-second-data-throughput",
       "visibility": "public"
     },
     {
@@ -1799,7 +1850,7 @@
       "unit": "Tbps",
       "node_id": "dept-decix-ix",
       "as_of": "2022-12-14",
-      "source": "https://www.de-cix.net/en/about-de-cix/media/press-releases/new-data-record-at-europes-largest-internet-exchange-de-cix-frankfurt-reaches-14-4-terabits-per-second",
+      "source": "https://www.de-cix.net/en/about-de-cix/news/2022-traffic-round-up",
       "visibility": "public"
     },
     {
@@ -1883,19 +1934,19 @@
       "unit": "TWh",
       "node_id": "pro-enefg-compliance",
       "as_of": "2015-12-31",
-      "source": "https://www.bitkom.org/sites/main/files/2025-11/bitkom-studie-rechenzentren-in-deutschland-2025.pdf",
+      "source": "https://www.bitkom.org/sites/main/files/2023-05/BitkomStudieRechenzentreninDeutschland2023.pdf",
       "visibility": "public"
     },
     {
       "metric": "germany_dc_electricity_twh",
       "label": "German data center electricity consumption",
       "group": "German data center electricity consumption (TWh)",
-      "value": 12.4,
+      "value": 12.6,
       "status": "actual",
       "unit": "TWh",
       "node_id": "pro-enefg-compliance",
       "as_of": "2016-12-31",
-      "source": "https://www.bitkom.org/sites/main/files/2025-11/bitkom-studie-rechenzentren-in-deutschland-2025.pdf",
+      "source": "https://www.bitkom.org/sites/main/files/2023-05/BitkomStudieRechenzentreninDeutschland2023.pdf",
       "visibility": "public"
     },
     {
@@ -1907,7 +1958,7 @@
       "unit": "TWh",
       "node_id": "pro-enefg-compliance",
       "as_of": "2017-12-31",
-      "source": "https://www.bitkom.org/sites/main/files/2025-11/bitkom-studie-rechenzentren-in-deutschland-2025.pdf",
+      "source": "https://www.bitkom.org/sites/main/files/2023-05/BitkomStudieRechenzentreninDeutschland2023.pdf",
       "visibility": "public"
     },
     {
@@ -1919,7 +1970,7 @@
       "unit": "TWh",
       "node_id": "pro-enefg-compliance",
       "as_of": "2018-12-31",
-      "source": "https://www.bitkom.org/sites/main/files/2025-11/bitkom-studie-rechenzentren-in-deutschland-2025.pdf",
+      "source": "https://www.bitkom.org/sites/main/files/2023-05/BitkomStudieRechenzentreninDeutschland2023.pdf",
       "visibility": "public"
     },
     {
@@ -1931,19 +1982,19 @@
       "unit": "TWh",
       "node_id": "pro-enefg-compliance",
       "as_of": "2019-12-31",
-      "source": "https://www.bitkom.org/sites/main/files/2025-11/bitkom-studie-rechenzentren-in-deutschland-2025.pdf",
+      "source": "https://www.bitkom.org/sites/main/files/2023-05/BitkomStudieRechenzentreninDeutschland2023.pdf",
       "visibility": "public"
     },
     {
       "metric": "germany_dc_electricity_twh",
       "label": "German data center electricity consumption",
       "group": "German data center electricity consumption (TWh)",
-      "value": 16,
+      "value": 16.3,
       "status": "actual",
       "unit": "TWh",
       "node_id": "pro-enefg-compliance",
       "as_of": "2020-12-31",
-      "source": "https://www.bitkom.org/sites/main/files/2025-11/bitkom-studie-rechenzentren-in-deutschland-2025.pdf",
+      "source": "https://www.bitkom.org/sites/main/files/2023-05/BitkomStudieRechenzentreninDeutschland2023.pdf",
       "visibility": "public"
     },
     {
@@ -1955,7 +2006,7 @@
       "unit": "TWh",
       "node_id": "pro-enefg-compliance",
       "as_of": "2021-12-31",
-      "source": "https://www.bitkom.org/sites/main/files/2025-11/bitkom-studie-rechenzentren-in-deutschland-2025.pdf",
+      "source": "https://www.bitkom.org/sites/main/files/2023-05/BitkomStudieRechenzentreninDeutschland2023.pdf",
       "visibility": "public"
     },
     {
@@ -1967,7 +2018,7 @@
       "unit": "TWh",
       "node_id": "pro-enefg-compliance",
       "as_of": "2022-12-31",
-      "source": "https://www.borderstep.de/facts-and-figures/zahlen-aus-der-welt-der-rechenzentren/",
+      "source": "https://www.bitkom.org/sites/main/files/2023-05/BitkomStudieRechenzentreninDeutschland2023.pdf",
       "visibility": "public"
     },
     {
@@ -2010,36 +2061,12 @@
       "metric": "frankfurt_dc_capacity_mw",
       "label": "Frankfurt colocation & IT capacity",
       "group": "Frankfurt data center IT capacity (MW)",
-      "value": 745,
-      "status": "actual",
-      "unit": "MW",
-      "node_id": "res-frankfurt-core-cluster",
-      "as_of": "2021-12-31",
-      "source": "https://www.cbre.co.uk/press-releases/frankfurt-becomes-a-1gw-data-centre-market-narrowing-the-gap-on-london",
-      "visibility": "public"
-    },
-    {
-      "metric": "frankfurt_dc_capacity_mw",
-      "label": "Frankfurt colocation & IT capacity",
-      "group": "Frankfurt data center IT capacity (MW)",
-      "value": 861,
-      "status": "actual",
-      "unit": "MW",
-      "node_id": "res-frankfurt-core-cluster",
-      "as_of": "2022-12-31",
-      "source": "https://www.cbre.co.uk/press-releases/frankfurt-becomes-a-1gw-data-centre-market-narrowing-the-gap-on-london",
-      "visibility": "public"
-    },
-    {
-      "metric": "frankfurt_dc_capacity_mw",
-      "label": "Frankfurt colocation & IT capacity",
-      "group": "Frankfurt data center IT capacity (MW)",
       "value": 980,
       "status": "actual",
       "unit": "MW",
       "node_id": "res-frankfurt-core-cluster",
-      "as_of": "2023-12-31",
-      "source": "https://www.cbre.co.uk/press-releases/frankfurt-becomes-a-1gw-data-centre-market-narrowing-the-gap-on-london",
+      "as_of": "2024-12-31",
+      "source": "https://www.epra.com/download_file/3332/0",
       "visibility": "public"
     },
     {
@@ -2051,7 +2078,7 @@
       "unit": "MW",
       "node_id": "res-frankfurt-core-cluster",
       "as_of": "2025-06-30",
-      "source": "https://www.cbre.co.uk/press-releases/frankfurt-becomes-a-1gw-data-centre-market-narrowing-the-gap-on-london",
+      "source": "https://dcnnmagazine.com/business/real-estate/frankfurt-becomes-1gw-dc-market-closing-in-on-london/",
       "visibility": "public"
     },
     {
@@ -2148,18 +2175,6 @@
       "node_id": "cus-hyperscalers",
       "as_of": "2025-12-31",
       "source": "https://www.bitkom.org/sites/main/files/2025-11/bitkom-studie-rechenzentren-in-deutschland-2025.pdf",
-      "visibility": "public"
-    },
-    {
-      "metric": "mainova_dc_connected_mw",
-      "label": "Data center connected load in Mainova service area",
-      "group": "Germany & Frankfurt capacity benchmarks (MW)",
-      "value": 660,
-      "status": "actual",
-      "unit": "MW",
-      "node_id": "res-nrm-110kv-substations",
-      "as_of": "2025-11-25",
-      "source": "https://www.techpolicy.press/germanys-data-center-boom-is-pushing-the-power-grid-to-its-limits/",
       "visibility": "public"
     },
     {
@@ -2333,7 +2348,7 @@
       "kind": "challenge",
       "title": "Exhausted Frankfurt urban grid capacity pushes large connections into the 2030s",
       "scope": "org-wide",
-      "description": "Data centers already consume roughly 660 MW in Mainova's service area, leaving NRM's urban distribution grid near saturation and forcing new builds into private 110 kV substations or outer Rhine-Main municipalities.",
+      "description": "NRM's urban distribution grid is near saturation, forcing new builds into private 110 kV substations or outer Rhine-Main municipalities.",
       "priority": "high",
       "status": "validated",
       "origin": "outside_in",
@@ -2447,7 +2462,7 @@
       "tech_id": "tech:800-volt-dc-power-distribution-in-data-centers-84d1f697-76af-503f-9bab-e3517ac48ab3",
       "relevance": "medium",
       "discovery_hop": "adjacent_2hop",
-      "org_context": "Very dense racks may need direct current at 800 volts, which would change the electrical design of new halls.",
+      "org_context": "New AI halls in Frankfurt must fit more computing behind a grid connection that will not grow before the 2030s. Direct current at 800 volts loses less power on the way to the racks.",
       "status": "active",
       "posture": "observe",
       "owner_node_id": "dept-campus-ops",
@@ -2469,7 +2484,7 @@
       "tech_id": "tech:advanced-reconductoring-e014557e-9738-582e-b438-ffce8809239b",
       "relevance": "medium",
       "discovery_hop": "adjacent_2hop",
-      "org_context": "New conductors on existing towers can carry more power without a new route.",
+      "org_context": "The Rhein-Main-Link comes in 2033 at the earliest, and Frankfurt is short of power now. New conductors on the towers Amprion already has could carry more before then.",
       "status": "active",
       "posture": "assess",
       "owner_node_id": "dept-amprion-tx",
@@ -2607,7 +2622,7 @@
       "tech_id": "tech:grid-forming-inverters-046bb48b-2274-4444-a159-6f5ed0a9f1f4",
       "relevance": "medium",
       "discovery_hop": "adjacent_2hop",
-      "org_context": "Power-electronic converters providing synthetic inertia and voltage stability as HVDC corridors and inverter-based renewables dominate Hesse supply.",
+      "org_context": "Ultranet and the Rhein-Main-Link will feed the region through large converter stations. With grid-forming control, those stations help to hold the voltage steady for the data centers.",
       "status": "active",
       "posture": "pilot",
       "owner_node_id": "dept-amprion-tx",
@@ -2875,7 +2890,7 @@
       "tech_id": "tech:resilient-microgrids-98803174-7adf-41f2-a91d-d47e1837be2f",
       "relevance": "medium",
       "discovery_hop": "adjacent_2hop",
-      "org_context": "Campus-level microgrids combining dedicated 110 kV feeders, battery UPS and clean backup generation to bridge urban utility constraints.",
+      "org_context": "Digital Realty's campus in Fechenheim has its own 110 kV connection. With batteries and clean backup power, a campus like this could ask less of NRM's grid at peak hours.",
       "status": "active",
       "posture": "pilot",
       "owner_node_id": "dept-campus-ops",
@@ -2949,7 +2964,7 @@
       "tech_id": "tech:stationary-fuel-cell-power-plants-90b50870-59fb-4aa9-a7f7-a52740cee529",
       "relevance": "medium",
       "discovery_hop": "adjacent_2hop",
-      "org_context": "Power made on site could bridge the wait for a grid connection. Most units run on natural gas today, so it does not solve the renewable power rule.",
+      "org_context": "NRM's city grid is nearly full, so a campus in Frankfurt could make its own power while it waits for a connection. Most units run on natural gas, which does not meet the renewable power rule in the EnEfG.",
       "status": "active",
       "posture": "assess",
       "owner_node_id": "dept-campus-ops",
@@ -2994,7 +3009,7 @@
       "tech_id": "tech:superconducting-power-cables-d3622d17-b7e4-4ec5-b807-22d461a720a4",
       "relevance": "watch",
       "discovery_hop": "adjacent_2hop",
-      "org_context": "A superconducting cable carries far more power in a narrow trench, which would matter under a dense city. Essen ran one in its city grid.",
+      "org_context": "NRM has to bring more power to data centers under the streets of Frankfurt. A superconducting cable carries far more in a narrow trench. Essen ran one in its city grid.",
       "status": "active",
       "posture": "observe",
       "owner_node_id": "dept-mainova-nrm",
@@ -3034,7 +3049,6 @@
           "url": "https://press.aboutamazon.com/aws/2026/1/aws-launches-aws-european-sovereign-cloud-and-announces-expansion-across-europe",
           "title": "Amazon Press — AWS Launches AWS European Sovereign Cloud",
           "excerpt": "Amazon plans to invest more than €7.8 billion in the AWS European Sovereign Cloud in Germany and support an average of 2,800 full-time equivalent jobs annually",
-          "shows": "AWS launched its independent European Sovereign Cloud in Germany with over EUR 7.8B planned investment.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3063,7 +3077,6 @@
           "url": "https://www.de-cix.net/en/about-de-cix/media/press-releases/de-cix-global-data-traffic-volume-hits-record-breaking-79-exabytes-at-internet-exchanges-in-2025",
           "title": "DE-CIX — Global Data Traffic Hits 79 Exabytes in 2025",
           "excerpt": "At Europe’s largest Internet Exchange, DE-CIX Frankfurt, traffic rose to 48 EB, up 6% from 2024 and 65% higher than in 2021 (29 EB).",
-          "shows": "DE-CIX Frankfurt handled 48 exabytes of data traffic in 2025, up 65% since 2021.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3093,7 +3106,6 @@
           "url": "https://www.energiezukunft.eu/erneuerbare-energien/stromnetze-speicher/neue-regeln-bei-vergabe-von-netzanschluessen-fuer-speicher-und-grossverbraucher",
           "title": "energiezukunft — Reifegradverfahren statt Windhundprinzip",
           "excerpt": "Reifegradverfahren statt Windhundprinzip: Neue Regeln bei Vergabe von Netzanschlüssen für Speicher und Großverbraucher",
-          "shows": "German TSOs replaced the chronological Windhundprinzip with a maturity-based connection process.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3122,7 +3134,6 @@
           "url": "https://www.bitkom.org/Presse/Presseinformation/Bitkom-zur-Nationalen-Rechenzentrumsstrategie",
           "title": "Bitkom — Press Release on National Data Center Strategy",
           "excerpt": "Die Leistung der deutschen Rechenzentren ist 2025 auf 2.980 Megawatt gewachsen und soll bis 2030 über 5.000 Megawatt erreichen.",
-          "shows": "Bitkom noted German data center capacity reached 2,980 MW in 2025 and warned high power prices slow 2030 catch-up.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3152,7 +3163,6 @@
           "url": "https://www.germandatacenters.com/fileadmin/documents/pm/2026-03-18_GDA-PM_Nationale-RZ-Strategie.pdf",
           "title": "GDA — Press Release on National Data Center Strategy (PDF)",
           "excerpt": "Bis 2030 sollen sich die Kapazitäten mindestens verdoppeln, die KI-Rechenleistung vervierfachen. Die German Datacenter Association (GDA), die rund 270 Unternehmen der Branche vertritt, begrüßt die Strategie",
-          "shows": "GDA welcomed the federal strategy's 2030 goals while flagging municipal acceptance as a major missing pillar.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3184,7 +3194,6 @@
           "url": "https://bmds.bund.de/service/publikationen/nationale-rechenzentrumsstrategie",
           "title": "BMDS — Nationale Rechenzentrumsstrategie",
           "excerpt": "Die Nationale Rechenzentrumsstrategie wurde am 18. März 2026 vom Bundeskabinett veröffentlicht. Sie zielt darauf ab, die Rechenzentrumskapazitäten in Deutschland bis 2030 mindestens zu verdoppeln",
-          "shows": "Germany's Cabinet adopted the National Data Center Strategy on March 18, 2026 targeting 2x capacity and 4x AI compute by 2030.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3214,7 +3223,6 @@
           "url": "https://digitales.hessen.de/sites/digitales.hessen.de/files/2026-03/ergebnisse_der_arbeitsgruppen-rechzentren_hessen.pdf",
           "title": "Hesse Digital Ministry — Zukunftsagenda Rechenzentren Hessen (PDF)",
           "excerpt": "Rechenzentren bilden dafür die physische Grundlage. Sie ermöglichen Cloud-Computing, Künstliche Intelligenz, sichere Kommunikation sowie automatisierte Produktions- und Verwaltungsprozesse.",
-          "shows": "Hesse's Zukunftsagenda establishes a state-wide framework for data center siting, grid coordination and resilience.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3244,7 +3252,6 @@
           "url": "https://www.amprion.net/Energy-Market/Grid-Customers/Grid-Connection/End-Consumers.html",
           "title": "Amprion — New Procedure for End-Consumer Grid Connections",
           "excerpt": "The maturity assessment procedure will start in the TSO control areas on April 1, 2026, with an initial information and application phase.",
-          "shows": "Amprion activated the TSO maturity-based connection procedure on April 1, 2026 for data centers and large loads.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3274,7 +3281,6 @@
           "url": "https://www.orrick.com/en/Insights/2026/04/German-Energy-Efficiency-Act-Draft-Amendment-What-it-means-for-Companies-and-Data-Centres",
           "title": "Orrick — German Energy Efficiency Act Draft Amendment",
           "excerpt": "On 9 April 2026, the Federal Ministry for Economic Affairs and Energy published a draft bill to amend the EnEfG and several related instruments.",
-          "shows": "BMWE published a draft amendment on April 9, 2026 to recalibrate Germany's Energy Efficiency Act for data centers.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3306,7 +3312,6 @@
           "url": "https://digitales.hessen.de/presse/spatenstich-google-rechenzentrum-in-hanau",
           "title": "Hesse Digital Ministry — Spatenstich Google-Rechenzentrum in Hanau",
           "excerpt": "Mit dem Spatenstich zur Erweiterung des Rechenzentrums in Hanau startet Google sein milliardenschweres Investitionsprogramm in Hessen",
-          "shows": "Google broke ground on its Hanau expansion on April 28, 2026 as part of its EUR 5.5B German program.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3338,7 +3343,6 @@
           "url": "https://www.germandatacenters.com/news/detail/rechenzentrumsabwaerme-fuer-frankfurts-waermewende-gda-wirbt-fuer-realistische-umsetzungspfade/",
           "title": "GDA — Rechenzentrumsabwärme für Frankfurts Wärmewende",
           "excerpt": "German Datacenter Association begrüßt Berücksichtigung von Rechenzentren in der Kommunalen Wärmeplanung",
-          "shows": "GDA urged realistic grid, heat-pump and contractual pathways to unlock Frankfurt's municipal waste-heat potential.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3371,7 +3375,6 @@
           "url": "https://www.bundesnetzagentur.de/1107474",
           "title": "Bundesnetzagentur — Reform der Netzentgeltsystematik Strom (AgNes)",
           "excerpt": "Unsere Ziele: Kosten da veranschlagen, wo sie entstehen. Knappe Kapazitäten mit einem Preis versehen. Engpassmanagementkosten vermeiden.",
-          "shows": "Bundesnetzagentur's AgNes reform aims to price scarce grid capacity and allocate network costs by causality.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3403,7 +3406,6 @@
           "url": "https://www.roedl.com/insights/bnetza-rahmenbedingungen-netzanschluss-gross-batteriespeicher/",
           "title": "Rödl — BNetzA Rahmenbedingungen Netzanschluss Groß-Batteriespeicher",
           "excerpt": "Die Bundesnetzagentur legt in ihrem Beschluss vom 4.5.2026 (Az. BK6-25-287) fest, unter welchen Bedingungen Netzbetreiber den Anschluss von (Groß-)Batteriespeichern verweigern dürfen",
-          "shows": "BNetzA clarified that large batteries have no KraftNAV priority right, reinforcing TSO discretion in congested queues.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3433,7 +3435,6 @@
           "url": "https://www.bitkom.org/Presse/Presseinformation/Bitkom-zum-Energieeffizienzgesetz",
           "title": "Bitkom — Press Release on EnEfG Cabinet Amendment",
           "excerpt": "Am heutigen Mittwoch verabschiedet die Bundesregierung die Novelle des Energieeffizienzgesetzes (EnEfG).",
-          "shows": "Germany's Cabinet adopted the EnEfG amendment on June 24, 2026 amid industry criticism over rigid PUE rules.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3462,7 +3463,6 @@
           "url": "https://www.de-cix.net/en/about-de-cix/media/press-releases/world-cup-drives-global-de-cix-internet-traffic-to-a-new-record-high",
           "title": "DE-CIX — World Cup Drives Global Traffic to 29.5 Tbps",
           "excerpt": "At the same time, DE-CIX Frankfurt , Europe’s largest Internet Exchange, also set a new record of 19.636 Tbit/s .",
-          "shows": "DE-CIX Frankfurt hit 19.636 Tbps during the July 2026 FIFA World Cup, up 89% over five years.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3492,7 +3492,6 @@
           "url": "https://cms.law/de/deu/legal-updates/netzpaket-2026-neue-regeln-fuer-netzanschluesse-geplant",
           "title": "CMS — Netzpaket 2026: Neue Regeln für Netzanschlüsse geplant",
           "excerpt": "Am 29. Juli 2026 hat das Bundeskabinett das sogenannte",
-          "shows": "Germany's Federal Cabinet approved the Netzpaket 2026 bill on July 29, 2026 to reform grid connections.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3522,7 +3521,6 @@
           "url": "https://www.datacenter-insider.de/frankfurt-bleibt-rechenzentrumshub-trotz-stromengpaessen-a-4524512d6244c1d4282a4712b004ceea/",
           "title": "DataCenter-Insider — Frankfurt bleibt Rechenzentrumshub trotz Stromengpässen",
           "excerpt": "Frankfurt profitiert zwar vom DE-CIX, aber Stromkapazitäten und Netzanschlusszeiten begrenzen die weitere Expansion.",
-          "shows": "DE-CIX keeps Frankfurt on top in Europe, but urban power capacity and connection times constrain inner-city expansion.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3552,7 +3550,6 @@
           "url": "https://www.germandatacenters.com/news/detail/enefg-novelle-gda-wirbt-in-der-bundestagsanhoerung-fuer-lastabhaengige-pue-werte/",
           "title": "GDA — EnEfG-Novelle: Bundestagsanhörung für lastabhängige PUE-Werte",
           "excerpt": "Die Energieeffizienz von Rechenzentren soll künftig über einen festen PUE-Grenzwert bewertet werden.",
-          "shows": "GDA testified at the Bundestag EnEfG hearing urging load-dependent PUE thresholds over rigid static caps.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3582,7 +3579,6 @@
           "url": "https://www.nttdata.com/en-hk/news/2026/ntt-data-cuts-data-center-carbon-emissions",
           "title": "NTT DATA — 2026 Sustainability Report Press Release",
           "excerpt": "NTT DATA Cuts Data Center Carbon Emissions 34% While Scaling for the AI Economy",
-          "shows": "NTT DATA reported a 34% data center emissions cut alongside AI expansion and Frankfurt waste-heat delivery.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3611,7 +3607,6 @@
           "url": "https://www.de-cix.net/_Resources/Persistent/4/f/b/2/4fb27176889a59fefe1440c1bdeaa3aeb85b0b12/2026-10-14%20-%20Internet%20Records%20Topple%20at%20Breakneck%20Speed-%20DE-CIX%20Frankfurt%20Breaks%20the%2021-Terabit%20Mark.pdf",
           "title": "DE-CIX — Frankfurt Breaks 21-Terabit Mark (PDF)",
           "excerpt": "On Tuesday evening, 21.47 terabits per second (Tbit/s) were transmitted via DE-CIX Frankfurt for the first time.",
-          "shows": "DE-CIX Frankfurt jumped to 21.47 Tbps on October 14, 2026, just 25 days after its previous milestone.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3626,8 +3621,8 @@
     {
       "id": "sig-20261103-bitkom-ai-boom-23-5b",
       "pocket": "events",
-      "title": "Bitkom reports record EUR 23.5 billion German data center investment in 2026 led by Hesse",
-      "summary": "Bitkom's November 3, 2026 study reported German data center investments surging 57% to EUR 23.5 billion in 2026, electricity demand climbing to ~23 TWh, and AI/HPC projected to hit 55% of capacity by 2035.",
+      "title": "Bitkom counts on a record EUR 23.5 billion for German data centers in 2026, with Hesse the largest hub",
+      "summary": "Bitkom expects German data center investment to rise 57% to EUR 23.5 billion in 2026 and power demand to reach about 23 TWh. Hesse has the most IT capacity of all states.",
       "observed_at": "2026-11-03",
       "tech_ids": [
         "tech:hyperscale-ai-data-center-infrastructure-b8c10b15-deb8-4a07-80ee-3dcd8298e980"
@@ -3643,7 +3638,6 @@
           "url": "https://www.bitkom.org/Presse/Presseinformation/KI-Boom-treibt-Rechenzentren-in-Deutschland",
           "title": "Bitkom — KI-Boom treibt Rechenzentren in Deutschland",
           "excerpt": "Rekordinvestitionen von 23,5 Milliarden Euro im Jahr 2026, ein Plus von 57 Prozent Hessen ist Deutschlands Rechenzentrums-Standort Nr. 1",
-          "shows": "German data center investment jumped 57% to EUR 23.5B in 2026 with Hesse remaining Germany's No. 1 hub.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3676,7 +3670,6 @@
           "url": "https://www.mainova.de/de/ihre-mainova/presse/pressemitteilungen/2026/rechenzentrum-heizt-kuenftig-1-100-wohnungen-der-friedrich-ebert-siedlung-im-frankfurter-gallus-173472",
           "title": "Mainova — Rechenzentrum heizt künftig 1.100 Wohnungen im Gallus",
           "excerpt": "Im Jahr 2040 sollen die rund 1.100 Wohnungen in der Friedrich-Ebert-Siedlung vollständig mit der Serverabwärme aus dem benachbarten Rechenzentrum der Telehouse versorgt werden.",
-          "shows": "Mainova, ABG and Telehouse will heat 1,100 Gallus apartments with server waste heat starting autumn 2027.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3691,8 +3684,8 @@
     {
       "id": "sig-20261112-amprion-rhein-main-link",
       "pocket": "tech",
-      "title": "Amprion advances 8 GW Rhein-Main-Link underground HVDC corridor targeting Hesse wind-power delivery from 2033",
-      "summary": "Amprion confirmed planning progress across the ten approval sections of the Rhein-Main-Link (Projects 82–82c), an underground HVDC corridor bringing up to 8 GW of northern wind electricity directly into Frankfurt Rhine-Main from 2033.",
+      "title": "The Rhein-Main-Link should bring up to 8 GW of wind power to Hesse from 2033",
+      "summary": "The Rhein-Main-Link is split into ten sections for approval. It should bring up to 8 GW of wind power to Hesse, and Amprion expects this from 2033.",
       "observed_at": "2026-11-12",
       "tech_ids": [
         "tech:hvdc-supergrids-1526a850-6572-4a20-ab46-01ecc0e2df8a"
@@ -3708,7 +3701,6 @@
           "url": "https://www.amprion.net/Netzausbau/Unsere-Projekte/Rhein-Main-Link/",
           "title": "Amprion — Rhein-Main-Link Project Overview",
           "excerpt": "Der leistungsstarke Energiekorridor wird voraussichtlich ab 2033 bis zu acht Gigawatt (GW) regenerativ produzierten Windstrom direkt nach Hessen bringen und dort die Wirtschaftsregion Rhein-Main stärken.",
-          "shows": "Amprion's Rhein-Main-Link is planned to deliver up to 8 GW of northern wind electricity directly into Hesse from 2033.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3738,7 +3730,6 @@
           "url": "https://www.digitalrealty.com/about/newsroom/press-releases/3404295/digital-realty-supports-growth-at-digital-park-fechenheim-with-dedicated-110-kv-power-connection-now-online",
           "title": "Digital Realty — Digital Park Fechenheim Dedicated 110 kV Connection",
           "excerpt": "Digital Realty Supports Growth at Digital Park Fechenheim with Dedicated 110 kV Power Connection Now Online",
-          "shows": "Digital Realty energized a dedicated 110 kV connection for Digital Park Fechenheim on November 17, 2026.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3753,8 +3744,8 @@
     {
       "id": "sig-20261119-decix-gta-vi-22-15tbps",
       "pocket": "events",
-      "title": "GTA VI launch drives DE-CIX global traffic to 33.03 Tbps and Frankfurt to 22.15 Tbps",
-      "summary": "The November 18, 2026 launch of GTA VI pushed global DE-CIX traffic to an all-time high of 33.03 Tbps (+25% over early-2026 weekly averages), with DE-CIX Frankfurt hitting 22.15 Tbps.",
+      "title": "Traffic before the GTA VI release reaches 33.03 Tbps at DE-CIX, 22.15 Tbps of it in Frankfurt",
+      "summary": "DE-CIX measured a global peak of 33.03 Tbps on 18 November 2026, the evening before GTA VI came out. Frankfurt reached 22.15 Tbps.",
       "observed_at": "2026-11-19",
       "tech_ids": [],
       "target_node_ids": [
@@ -3767,7 +3758,7 @@
           "url": "https://www.de-cix.net/en/about-de-cix/media/press-releases/gta-vi-global-data-traffic-hits-record-breaking-high",
           "title": "DE-CIX — GTA VI Global Data Traffic Record",
           "excerpt": "At DE-CIX Frankfurt, Europe's largest Internet Exchange, exceptionally high data traffic of 22.15 terabits per second was also recorded",
-          "shows": "GTA VI launch traffic pushed DE-CIX global throughput to 33.03 Tbps and Frankfurt to 22.15 Tbps.",
+          "shows": "DE-CIX measured a global peak of 33.03 Tbps on 18 November 2026, the evening before GTA VI came out. Frankfurt reached 22.15 Tbps.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3798,7 +3789,6 @@
           "url": "https://www.transnetbw.de/de/newsroom/news/erster-Gleichstromfluss-bei-ULTRANET",
           "title": "TransnetBW — Erster Gleichstromfluss bei ULTRANET",
           "excerpt": "Auf der Gleichstromverbindung ULTRANET fließt erstmals Strom. Mit diesem Meilenstein beginnt die Inbetriebnahme des ersten Gleichstrom-Energiekorridors Deutschlands.",
-          "shows": "Ultranet achieved Germany's first HVDC corridor power flow on December 4, 2026.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3828,7 +3818,6 @@
           "url": "https://www.bitkom.org/Presse/Presseinformation/Fast-fuenf-Jahre-zum-fertigen-Rechenzentrum",
           "title": "Bitkom — Fast fünf Jahre bis zum fertigen Rechenzentrum",
           "excerpt": "Von der ersten Anforderungsdefinition und Standortsuche bis zur Inbetriebnahme dauert es 56 Monate.",
-          "shows": "Planning, permitting and building a German data center takes 56 months on average according to Bitkom's Dec 2026 study.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3843,8 +3832,8 @@
     {
       "id": "sig-20261225-tso-reifegrad-54-offers",
       "pocket": "events",
-      "title": "German TSOs award 54 grid connections in first maturity-based cycle including 12 data centers",
-      "summary": "In the first completed cycle of Germany's TSO maturity-based allocation (nearly 350 requests), TSOs awarded 54 binding extra-high-voltage offers: 35 large batteries (12.4 GW) and 12 data centers (5.6 GW).",
+      "title": "German grid operators offer 54 connections in the first maturity round, 12 of them to data centers",
+      "summary": "In the first round that ranks projects by maturity, the German transmission operators offered 54 grid connections: 35 to large batteries (12.4 GW) and 12 to data centers (5.6 GW). Nearly 350 projects had applied.",
       "observed_at": "2026-12-25",
       "tech_ids": [
         "tech:long-duration-energy-storage-1f0079ef-18ee-4e79-b9a3-696dd6185a43"
@@ -3861,7 +3850,7 @@
           "url": "https://www.pv-magazine.de/2026/12/25/jahresrueckblick-2026-54-neue-netzanschluesse-im-ersten-reifegradverfahren-der-uebertragungsnetzbetreiber-vergeben-davon-35-fuer-grosse-batteriespeicher-und-12-fuer-rechenzentren/",
           "title": "PV Magazine — 54 neue Netzanschlüsse im ersten Reifegradverfahren",
           "excerpt": "54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für große Batteriespeicher und 12 für Rechenzentren",
-          "shows": "Germany's first TSO maturity-based cycle awarded 54 offers out of ~350 requests, including 12 data centers.",
+          "shows": "In the first round that ranks projects by maturity, the German transmission operators offered 54 grid connections: 35 to large batteries (12.4 GW) and 12 to data centers (5.6 GW). Nearly 350 projects had applied.",
           "http_status": 200,
           "reachability": "reachable",
           "evidence_seen": true,
@@ -3879,7 +3868,7 @@
       "id": "thm-decix-traffic-acceleration",
       "title": "Our reading: DE-CIX Frankfurt leaps from 18.7 to 22.15 Tbps in one year on streaming, gaming and AI",
       "subtitle": "Four DE-CIX traffic milestone signals",
-      "summary": "DE-CIX Frankfurt shattered records in rapid succession—48 exabytes in 2025, 19.636 Tbps during the July World Cup, 21.47 Tbps in October and 22.15 Tbps during November's GTA VI launch—reinforcing the network gravity that keeps customers anchored in Rhine-Main despite power scarcity.",
+      "summary": "DE-CIX Frankfurt moved 48 exabytes in 2025. In 2026 its peak reached 19.636 Tbps during the World Cup in July, 21.47 Tbps in October and 22.15 Tbps in November, the evening before GTA VI came out. Customers stay close to the exchange although power is scarce.",
       "opportunities": [
         "Unmatched peering density sustains low ~3% vacancy and strong pricing power for Frankfurt colocation campuses."
       ],
@@ -4139,7 +4128,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-30T11:17:03.565Z",
+  "built_at": "2026-12-31T09:54:39.486Z",
   "implications": [
     {
       "id": "imp-20260115-aws-eu-sovereign-cloud",
@@ -4498,7 +4487,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Urban power bottlenecks and multi-year connection wait times cap inner-Frankfurt growth, pushing incremental megawatts to outer Rhine-Main towns and rival European hubs.",
-      "belief_delta": "Confirms a structural split in Rhine-Main: inner Frankfurt stays Europe's top interconnection hub while new multi-MW builds spill into surrounding Hessian towns.",
+      "belief_delta": "Frankfurt stays Europe's top hub for connections, while scarce power and long waits limit growth in the inner city.",
       "changes": [
         {
           "node_id": "res-frankfurt-core-cluster",
@@ -4584,8 +4573,8 @@
         "cap-liquid-cooling-ai"
       ],
       "direction": "opportunity",
-      "impact_summary": "Investment of EUR 23.5 billion in 2026, up 57%, keeps money flowing to Hesse, which the industry body ranks first in Germany.",
-      "belief_delta": "Updates capital expectations upward—EUR 23.5B in 2026 (+57% YoY)—confirming investor demand is surging faster than Germany's grid and permitting capacity.",
+      "impact_summary": "Bitkom expects EUR 23.5 billion for Germany in 2026, up 57%. Hesse has the most IT capacity, so much of the pressure on power lands around Frankfurt.",
+      "belief_delta": "Bitkom expects EUR 23.5 billion of investment in 2026, 57% more than in 2025.",
       "changes": [
         {
           "node_id": "cap-liquid-cooling-ai",
@@ -4631,7 +4620,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "The line is to bring up to 8 GW of northern wind power straight to Hesse from 2033. Until then it gives Frankfurt no extra power.",
-      "belief_delta": "Establishes an explicit 2033 horizon for 8 GW of northern wind power into Hesse, framing 2027-2032 as a finite transmission bridge rather than permanent stagnation.",
+      "belief_delta": "Amprion now names 2033 for 8 GW of northern wind power to Hesse. Until then Frankfurt has to work with the grid it has.",
       "changes": [
         {
           "node_id": "res-amprion-rhein-main-link",
@@ -4653,7 +4642,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "A dedicated 110 kV connection now serves Digital Park Fechenheim. A campus with its own high-voltage feed can still grow inside Frankfurt.",
-      "belief_delta": "Proves that well-capitalized operators can bypass congested urban distribution feeders by funding dedicated 110 kV underground connections directly.",
+      "belief_delta": "An operator with a 110 kV connection of its own can secure power for a whole campus.",
       "changes": [
         {
           "node_id": "cap-private-substation-build",
@@ -4674,12 +4663,12 @@
         "off-peering-interconnection"
       ],
       "direction": "opportunity",
-      "impact_summary": "Frankfurt carried 22.15 Tbps on the day of a large game release. One event says little about lasting demand.",
-      "belief_delta": "Confirms Frankfurt's interconnection gravity keeps accelerating—hitting 22.15 Tbps under a 25% global surge—making latency-sensitive workloads hard to relocate.",
+      "impact_summary": "Frankfurt carried 22.15 Tbps on the evening before a large game release. One event says little about lasting demand.",
+      "belief_delta": "The peak in Frankfurt rose from 21.47 Tbps in October to 22.15 Tbps in November.",
       "changes": [
         {
           "node_id": "res-decix-apollon-fabric",
-          "change": "DE-CIX Frankfurt demonstrates multi-terabit headroom above 22 Tbps without congestion."
+          "change": "DE-CIX Frankfurt has to plan for peaks above 22 Tbps."
         }
       ],
       "time_horizon": "1-3y",
@@ -4744,7 +4733,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Twelve of the 54 connection offers went to data centers and 35 to large batteries. Data centers now compete with batteries for the same grid room.",
-      "belief_delta": "Shifts the TSO maturity queue from theoretical rationing to concrete megawatts, proving 12 ready data centers can win 5.6 GW while filtering out ~85% of speculative bids.",
+      "belief_delta": "Data centers got 12 of the 54 offers, with 5.6 GW. Most of the nearly 350 applicants got none in this round.",
       "changes": [
         {
           "node_id": "off-hv-grid-connections",
@@ -4763,7 +4752,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:germany-frankfurt-dc",
-    "checked_at": "2026-12-30T11:17:03.507Z",
+    "checked_at": "2026-12-31T09:54:39.431Z",
     "gaps": [
       {
         "kind": "stale_measure",
@@ -4804,12 +4793,6 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "mainova_dc_connected_mw",
-        "message": "Measure 'Data center connected load in Mainova service area' (mainova_dc_connected_mw) is stale (> 14 days since 2025-11-25)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
         "entity_id": "frankfurt_vacancy_pct",
         "message": "Measure 'Frankfurt data center vacancy rate' (frankfurt_vacancy_pct) is stale (> 14 days since 2025-11-01)."
       },
@@ -4840,14 +4823,8 @@
     ]
   },
   "validation": {
-    "ok": false,
-    "issues": [
-      {
-        "severity": "error",
-        "code": "audit_log_broken",
-        "message": "audit.jsonl: a line that this machine saw is gone (e84a77f81e67, in /Users/mz/.signals-ontology/audit-heads.jsonl)"
-      }
-    ]
+    "ok": true,
+    "issues": []
   },
   "edition": "public",
   "compare_family": "Grids and compute",
@@ -4904,6 +4881,8 @@
         "caption": "Outages can be much shorter, because the network detects, isolates and reroutes on its own, in milliseconds."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "Distributed sensors and smart meters feed grid measurements to the algorithms, which use machine learning to spot anomalies. When a fault appears, the software diagnoses it and isolates the affected section. It then calculates a new route for power that keeps the rest of the system stable.",
         "The aim is shorter outages, because the network reconfigures itself instead of waiting for people to find the fault and switch lines. The same monitoring can flag degrading equipment, so crews can repair it before it fails."
       ],
@@ -4980,6 +4959,8 @@
         "caption": "Air or steam passed through the insulated stack picks up stored heat for industry, reducing reliance on fossil fuels."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Electricity, typically from wind or solar power, heats an insulated stack of refractory ceramic bricks, which hold the energy as heat. When a factory needs it, air or steam passes through the brick matrix, picks up the stored heat and carries it to the process.",
         "The battery lets variable renewable power supply continuous heat to industries such as cement, steel, food and chemicals. It stands in for fossil fuel burners where a process is hard to run directly on electricity."
       ],
@@ -5076,6 +5057,8 @@
         "caption": "Each new reading revises the forecast, which helps utilities decide which power plants to run."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The forecasting model, typically a deep neural network, takes in past demand, weather, consumer behavior, the layout of the grid and live sensor readings. It learns how these factors combine, including effects that do not rise in a straight line. Its output is the expected load over several time spans, revised as new readings arrive.",
         "Grid operators and utilities use the forecasts to decide which power plants to run and when to ask customers to use less. Unlike methods built on historical averages and simple statistics, the model can follow many interacting causes of demand at once."
       ],
@@ -5160,6 +5143,8 @@
         "caption": "Stored renewable surplus can cover periods of low generation, so fossil fuel peaker plants can be retired."
       },
       "description": [
+        "It is fully proven, and early adopters use it.",
+        "No record yet: Dependencies.",
         "Long-duration storage takes surplus electricity, keeps it in another form and turns it back into power later. Pumped hydro lifts water to a higher reservoir, and compressed air systems push air into underground caverns. Both drive turbines on release. Flow batteries circulate liquid electrolytes, and larger tanks add storage capacity. Iron-air batteries work by reversible rusting.",
         "The purpose is to cover long stretches of weak wind and sun, so grids rely less on fossil peaker plants and waste less renewable power."
       ],
@@ -5296,6 +5281,8 @@
         "caption": "Power is generated and distributed on site, and the containerized format cuts deployment from months to weeks."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Rules, Fiction, Dependencies.",
         "One or two containers hold the main equipment of the mini-grid, including batteries, inverters and controls. They are delivered to the site, installed and connected to solar panels. The batteries store energy from the panels, and local wires carry power to nearby homes and businesses.",
         "These systems bring electricity to places such as villages without a national grid connection. Assembling the equipment in advance shortens the work on site, compared with designing and building each power station individually."
       ],
@@ -5362,6 +5349,8 @@
         "caption": "The cell can be more compact and hold more energy, with no flammable liquid electrolyte inside."
       },
       "description": [
+        "A full prototype has been shown to work, and we found no use outside tests.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Lithium ions move between the electrodes through a solid layer instead of a liquid. The solid layer physically blocks dendrites, the lithium growths that short-circuit a cell. That allows an anode of lithium metal, which holds more energy than the usual graphite.",
         "Solid-state batteries are meant for electric vehicles and other uses that need more energy in the same space, without a flammable liquid. The limit is the boundary between electrolyte and electrode, which must stay stable through many charge cycles."
       ],
@@ -5461,13 +5450,15 @@
       ]
     },
     "tech:next-generation-energy-storage-b2879f68-ae84-43d8-a279-e4b57a05194c": {
-      "level": 7,
+      "level": 8,
       "explainer": "next-generation-energy-storage",
       "explainer_text": {
         "headline": "In a solid-state cell, lithium ions cross a solid layer and collect as metal to store power.",
         "caption": "A ceramic or polymer layer mitigates thermal runaway, while dendrite suppression and long-term lifetime remain open challenges for these prototypes."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "In a solid-state cell, lithium ions cross a ceramic or polymer layer and collect as metal during charging. Sodium-ion cells instead move sodium ions from the cathode into an anode such as hard carbon, then release them on discharge. Zinc-air cells use oxygen from the air to oxidize a porous zinc anode, which releases electrons to the circuit.",
         "These batteries store power for the grid, including backup over several days, and sodium and zinc ease reliance on critical minerals. In lithium-metal designs, the limit is dendrites, metal growths that can short-circuit a cell."
       ],
@@ -5531,6 +5522,16 @@
             "url": "https://www.caixinglobal.com/2024-05-14/china-launches-first-major-sodium-ion-battery-energy-storage-station-102196193.html",
             "title": "China launches first major sodium-ion battery energy storage station"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "2025-07",
+          "event": "HiNa Battery delivered a 1.1 MWh sodium-ion battery cluster to a German energy company for integration into a containerized storage system.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.pv-magazine.com/2026/09/08/hina-battery-scales-korean-sodium-ion-partnership-from-15-mwh-to-10-gwh/",
+            "title": "HiNa Battery scales Korean sodium-ion partnership from 15 MWh to 10 GWh"
+          }
         }
       ],
       "forecasts": [
@@ -5554,6 +5555,8 @@
         "caption": "In favorable weather, existing lines can carry up to 30% more power, which helps utilities defer upgrades."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Fiction, Dependencies.",
         "Sensors along the line track the temperature and sag of the conductor, the wire that carries the power. They also measure air temperature, wind and sunlight. Algorithms combine these readings with weather forecasts to calculate the ampacity, the highest current the line can safely carry. Grid operators use that figure when they dispatch power and manage congestion.",
         "A fixed rating assumes hot, still, sunny weather, while dynamic rating lets existing lines carry more when conditions cool them. This relieves bottlenecks without building new lines. The extra room depends on the weather, and other equipment connected to the line can cap how much of it is usable."
       ],
@@ -5650,6 +5653,8 @@
         "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The twin takes in readings from grid control systems, smart meters and weather sensors, along with records of the equipment. Physics-based models calculate how power flows, how equipment heats and how generators respond. Machine learning finds patterns in the data and predicts the states the system is heading toward.",
         "Grid operators use the replica to rehearse the loss of a line or generator without putting equipment or service at risk. It also helps them judge proposed investments, check new control methods and schedule maintenance according to the actual wear on equipment."
       ],
@@ -5736,6 +5741,8 @@
         "caption": "Its software behaves like a spinning generator, so it can keep an islanded grid running."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction.",
         "A grid-forming inverter's control software sets the voltage and frequency at its connection, instead of copying a signal already on the grid. Algorithms make it behave like a spinning generator, including inertia, which is resistance to sudden frequency changes. Fast current limiting restrains its output during faults.",
         "These inverters help keep grids stable where few spinning generators are running. They can also run an isolated section of grid and restart a network after a blackout, which inverters that only follow the grid are not designed to do."
       ],
@@ -5832,6 +5839,8 @@
         "caption": "Plants can retire fossil fuel boilers and run on heat they used to throw away."
       },
       "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "The heat pump draws warmth from a source such as a chiller, a kiln or wastewater. An electric compressor then raises it to a much higher temperature, either through a circulating refrigerant or by compressing the waste vapor itself. The resulting steam feeds the plant's existing steam network.",
         "These heat pumps supply process heat to industries such as food, paper, textiles and chemicals. A boiler makes all its heat by burning fuel, whereas the pump reuses heat that the plant would otherwise throw away."
       ],
@@ -5908,6 +5917,8 @@
         "caption": "The dense heat makes technologies such as liquid cooling essential, and a single campus can reach gigawatt-scale power use, like a small city."
       },
       "description": [
+        "It works in real use, and early adopters use it: 1.5% of global total electricity consumption.",
+        "No record yet: Barriers.",
         "Inside a hyperscale AI data center, servers pair central processors with accelerators, such as graphics processing units, that handle the model calculations. Fast networks let thousands of these chips work together, while storage holds the data. Power equipment and backup supplies feed the machines, and cooling systems carry away their heat.",
         "The site concentrates enough computing to train large models and to answer requests from those already trained. Its densely packed chips turn large amounts of electricity into heat, so the computing it can hold depends on the power supplied and the heat removed."
       ],
@@ -6044,6 +6055,8 @@
         "caption": "It takes more when renewable power is abundant and eases off when supply is short, which helps stabilise the grid."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Control systems watch grid frequency, voltage and price signals and adjust production automatically. An aluminum smelter can briefly reduce the current to its electrolytic cells. A data center can move computing work to another time or place, or change how it runs its cooling.",
         "Flexible demand helps balance a grid with much wind and solar power, using more when supply is plentiful and less when it is short. The limit is the process itself: a plant can only shift as far and as long as its equipment and output allow."
       ],
@@ -6070,7 +6083,7 @@
         },
         {
           "level": 5,
-          "reached_on": "2005-07-28",
+          "reached_on": "2006",
           "event": "The EU CRISP project field test used PowerMatcher to steer flexible local installations and cut the imbalance of a portfolio with a wind farm by over 40%.",
           "confidence": "medium",
           "source": {
@@ -6110,6 +6123,8 @@
         "caption": "Stored renewable surplus can cover periods of low generation, so fossil fuel peaker plants can be retired."
       },
       "description": [
+        "It is fully proven, and early adopters use it.",
+        "No record yet: Dependencies.",
         "Long-duration storage takes surplus electricity, keeps it in another form and turns it back into power later. Pumped hydro lifts water to a higher reservoir, and compressed air systems push air into underground caverns. Both drive turbines on release. Flow batteries circulate liquid electrolytes, and larger tanks add storage capacity. Iron-air batteries work by reversible rusting.",
         "The purpose is to cover long stretches of weak wind and sun, so grids rely less on fossil peaker plants and waste less renewable power."
       ],
@@ -6246,6 +6261,8 @@
         "caption": "Critical facilities such as hospitals can stay powered while grid-forming inverters hold voltage and frequency stable."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A microgrid links sources such as solar panels, wind turbines, batteries and backup generators within a defined area. Local controllers manage each asset, while a higher-level system coordinates them. When the main grid fails, the microgrid disconnects and runs as an island. Grid-forming inverters then hold voltage and frequency stable.",
         "The job is to keep places such as hospitals, water plants and emergency centers powered when a wider blackout hits. With renewables and storage, a microgrid can ride through long outages with less reliance on fuel deliveries than backup generators need."
       ],
@@ -6344,28 +6361,11 @@
         }
       ]
     },
-    "tech:liquid-cooling-for-data-centers-7520c266-795f-4ae5-95a9-cc8ede19fce1": {
-      "level": 9,
-      "description": [
-        "In direct-to-chip cooling, coolant flows through a cold plate on each hot processor and picks up its heat. A distribution unit then passes that heat to the building's water loop. In immersion cooling, servers sit in a bath of fluid that does not conduct electricity.",
-        "Liquids carry far more heat than air, which suits densely packed racks of powerful chips. The loop can run with warmer water, so chillers can often be reduced or removed. Bringing fluid to the hardware adds maintenance work and, in piped systems, a risk of coolant leaks."
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "As hyperscale data centers continue to consume large amounts of water and AI workloads grow more intensive, traditional air-based cooling methods will likely become insufficient.",
-          "verdict": null,
-          "about": {
-            "title": "Advanced Cooling Technologies",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-454"
-        }
-      ]
-    },
     "tech:advanced-reconductoring-e014557e-9738-582e-b438-ffce8809239b": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "Crews take down the old conductors and string advanced ones, mostly on the same towers. Each new conductor has a stronger core, often made of a composite material. It can run hotter and carry more current without sagging as much as ordinary steel and aluminum wire.",
         "Reconductoring adds capacity along a route that already exists, which avoids finding a route for a new line. Other equipment bounds the gain: old towers may need replacement, and substations or nearby lines may be unable to take the extra power."
       ]
@@ -6378,6 +6378,8 @@
         "caption": "Its electronics also regulate voltage, isolate the two sides and let power flow both ways, for AC or DC."
       },
       "description": [
+        "A prototype works in real conditions, but we found no use outside tests.",
+        "No record yet: Cost, Fiction.",
         "A solid-state transformer converts incoming power in stages and switches it at a frequency far above that of the grid. High frequency allows a much smaller magnetic core, which still isolates the two sides. Control electronics regulate the output voltage and steer power in either direction, with AC or DC connections.",
         "The job is to link grids, chargers, solar panels, storage and data centers while actively controlling voltage, which a passive transformer cannot do. Its limit comes from the electronics: the design can fail in more ways than an iron-core transformer, especially under grid faults."
       ],
@@ -6466,23 +6468,11 @@
         }
       ]
     },
-    "tech:800-volt-dc-power-distribution-in-data-centers-84d1f697-76af-503f-9bab-e3517ac48ab3": {
-      "level": 7,
-      "description": [
-        "A single stage converts the grid's alternating current into high-voltage direct current for the racks. This equipment can sit in a power rack beside the computers, or convert medium-voltage grid power for a whole hall. Higher voltage means less current for the same power, so conductors can be thinner.",
-        "The design feeds dense AI racks with less copper and fewer conversions than lower-voltage distribution. Its limit is protection: direct current never passes through zero, which makes faults hard to interrupt, and fault current can rise within microseconds."
-      ]
-    },
-    "tech:grid-flexible-ai-computing-c593e0fd-d37f-5d24-abd3-c625a67e2c92": {
-      "level": 8,
-      "description": [
-        "The control software receives a signal from a utility or grid operator. It then pauses or delays low-priority jobs, gives some jobs fewer processors, limits processor power or moves work to another site. Urgent services keep running throughout.",
-        "The purpose is to turn down the computing work itself, rather than cover demand with batteries or generators at the data center. The design limits how far the load can drop, because only work that can slow, wait or move is free to cut."
-      ]
-    },
     "tech:sovereign-cloud-computing-infrastructure-adce156b-5c86-4e6a-b85f-e5b98c140484": {
       "level": 9,
       "description": [
+        "It is fully proven, and early adopters use it in the European Union: 15% of European cloud computing market.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A sovereign cloud provides computing, storage and databases from data centers inside the chosen jurisdiction. Local staff and local legal entities run it. It is kept separate from the provider's other cloud regions and may be built to keep working if outside links are cut.",
         "Public bodies and other buyers use this design to control who can reach their systems and which law applies. Sovereignty remains a matter of degree. A separated cloud still depends on any foreign parent company, and on chips and software made elsewhere."
       ],
@@ -6539,6 +6529,96 @@
         }
       ]
     },
+    "tech:800-volt-dc-power-distribution-in-data-centers-84d1f697-76af-503f-9bab-e3517ac48ab3": {
+      "level": 7,
+      "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "A single stage converts the grid's alternating current into high-voltage direct current for the racks. This equipment can sit in a power rack beside the computers, or convert medium-voltage grid power for a whole hall. Higher voltage means less current for the same power, so conductors can be thinner.",
+        "The design feeds dense AI racks with less copper and fewer conversions than lower-voltage distribution. Its limit is protection: direct current never passes through zero, which makes faults hard to interrupt, and fault current can rise within microseconds."
+      ]
+    },
+    "tech:stationary-fuel-cell-power-plants-90b50870-59fb-4aa9-a7f7-a52740cee529": {
+      "level": 9,
+      "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
+        "Stacks of many fuel cells take in a fuel, such as natural gas or hydrogen, and oxygen from air. An electrochemical reaction turns them into electricity and heat without burning the fuel. Around the stacks, a fuel processor prepares the fuel and power electronics condition the electrical output.",
+        "Such plants provide main or backup power to a site or the grid, and their heat can be used on site. Running on pure hydrogen, they give off only water besides power and heat, but a plant fed with natural gas still emits carbon dioxide."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1838",
+          "event": "The first published references to the hydrogen fuel cell appeared, in work by William Grove and Christian Friedrich Schönbein describing the principle.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Fuel_cell",
+            "title": "Fuel cell"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1842-10",
+          "event": "Grove wrote to Faraday that he had completed a gas battery producing current from hydrogen and oxygen; he published trial results in Philosophical Magazine in 1843.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.aps.org/apsnews/2019/09/grove-letter-faraday-fuel-cell",
+            "title": "October 1842: William Grove's letter to Faraday Describing a Fuel Cell"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1959",
+          "event": "Francis Bacon's team publicly demonstrated a 40-cell, 5 kW hydrogen-oxygen fuel cell battery, built with support from Marshall of Cambridge.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Francis_Thomas_Bacon",
+            "title": "Francis Thomas Bacon"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1971-05",
+          "event": "Connecticut Natural Gas demonstrated Powercel II, a Pratt & Whitney natural gas fuel cell unit, in Talcott Village near Hartford.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://time.com/archive/6877522/environment-a-cell-in-every-home/",
+            "title": "Environment: A Cell in Every Home?"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1973-01",
+          "event": "Hydro-Québec began a year-long test of six PC-11 fuel cell power plants (75 kW nominal) under actual operating conditions of an electrical network.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.osti.gov/etdeweb/biblio/7322018",
+            "title": "Fuel cells: prospects of their applications for electric utilities. [12.5 kW Powercel PC-11]"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1989-12",
+          "event": "Brooklyn Union signed a contract with ONSI to buy one of the first PC25 200 kW fuel cell power plants.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.osti.gov/biblio/201360",
+            "title": "Brooklyn Union's award-winning phosphoric-acid fuel cell installation"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2016-12",
+          "event": "EIA deployment data showed 56 fuel cell generating units above 1 MW in the United States, totalling 137 MW at the end of 2016, mostly added after 2013.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.eia.gov/todayinenergy/detail.php?id=35872",
+            "title": "EIA Today in Energy: U.S. fuel cell generating capacity"
+          }
+        }
+      ]
+    },
     "tech:hvdc-supergrids-e73437cb-46b7-4bf7-b0ba-1989630c2fe1": {
       "level": 8,
       "explainer": "hvdc-supergrids",
@@ -6547,6 +6627,8 @@
         "caption": "Distant wind and solar can reach demand centres with low losses, and grids that run out of step can share power."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction.",
         "Converter stations in an HVDC supergrid turn alternating current into direct current for the long haul, then back again for users. Overhead lines or submarine cables carry the power between stations. Voltage source converters control the power flow precisely and can join grids that run out of step with each other.",
         "The network is meant to bring wind, solar and hydro power to distant demand and to balance supply across regions. Its lines lose less energy over long distances than alternating current lines."
       ],
@@ -6683,6 +6765,8 @@
         "caption": "Distant wind and solar can reach demand centres with low losses, and grids that run out of step can share power."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction.",
         "Converter stations in an HVDC supergrid turn alternating current into direct current for the long haul, then back again for users. Overhead lines or submarine cables carry the power between stations. Voltage source converters control the power flow precisely and can join grids that run out of step with each other.",
         "The network is meant to bring wind, solar and hydro power to distant demand and to balance supply across regions. Its lines lose less energy over long distances than alternating current lines."
       ],
@@ -6811,88 +6895,11 @@
         }
       ]
     },
-    "tech:stationary-fuel-cell-power-plants-90b50870-59fb-4aa9-a7f7-a52740cee529": {
-      "level": 9,
-      "description": [
-        "Stacks of many fuel cells take in a fuel, such as natural gas or hydrogen, and oxygen from air. An electrochemical reaction turns them into electricity and heat without burning the fuel. Around the stacks, a fuel processor prepares the fuel and power electronics condition the electrical output.",
-        "Such plants provide main or backup power to a site or the grid, and their heat can be used on site. Running on pure hydrogen, they give off only water besides power and heat, but a plant fed with natural gas still emits carbon dioxide."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1838",
-          "event": "The first published references to the hydrogen fuel cell appeared, in work by William Grove and Christian Friedrich Schönbein describing the principle.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Fuel_cell",
-            "title": "Fuel cell"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1842-10",
-          "event": "Grove wrote to Faraday that he had completed a gas battery producing current from hydrogen and oxygen; he published trial results in Philosophical Magazine in 1843.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.aps.org/apsnews/2019/09/grove-letter-faraday-fuel-cell",
-            "title": "October 1842: William Grove's letter to Faraday Describing a Fuel Cell"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1959",
-          "event": "Francis Bacon's team publicly demonstrated a 40-cell, 5 kW hydrogen-oxygen fuel cell battery, built with support from Marshall of Cambridge.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Francis_Thomas_Bacon",
-            "title": "Francis Thomas Bacon"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1971-05",
-          "event": "Connecticut Natural Gas demonstrated Powercel II, a Pratt & Whitney natural gas fuel cell unit, in Talcott Village near Hartford.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://time.com/archive/6877522/environment-a-cell-in-every-home/",
-            "title": "Environment: A Cell in Every Home?"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1973-01",
-          "event": "Hydro-Québec began a year-long test of six PC-11 fuel cell power plants (75 kW nominal) under actual operating conditions of an electrical network.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.osti.gov/etdeweb/biblio/7322018",
-            "title": "Fuel cells: prospects of their applications for electric utilities. [12.5 kW Powercel PC-11]"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1989-12",
-          "event": "Brooklyn Union signed a contract with ONSI to buy one of the first PC25 200 kW fuel cell power plants.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.osti.gov/biblio/201360",
-            "title": "Brooklyn Union's award-winning phosphoric-acid fuel cell installation"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2016-12",
-          "event": "EIA deployment data showed 56 fuel cell generating units above 1 MW in the United States, totalling 137 MW at the end of 2016, mostly added after 2013.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.eia.gov/todayinenergy/detail.php?id=35872",
-            "title": "EIA Today in Energy: U.S. fuel cell generating capacity"
-          }
-        }
-      ]
-    },
     "tech:superconducting-power-cables-d3622d17-b7e4-4ec5-b807-22d461a720a4": {
       "level": 8,
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Adoption, Fiction.",
         "Thin tapes of superconducting material carry the current inside an insulating jacket. In most designs, pumps push liquid nitrogen along the cable to keep the tapes very cold. Terminals at each end connect the cable to ordinary copper equipment.",
         "Such a cable fits high capacity into tight routes, for example letting a medium-voltage city link do the work of a high-voltage one. The limit is that the cable must stay cold: cooling uses power, and alternating current still causes small losses."
       ],
@@ -6922,6 +6929,8 @@
     "tech:ultra-high-voltage-power-grid-c6bf1abd-a50d-4f13-aaad-2e47aab22129": {
       "level": 9,
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Raising the voltage lowers the losses in a power line. On a direct current link, a converter station uses solid-state switches called thyristors to turn alternating current into direct current. A second station near the users turns it back. Alternating current lines at ultra-high voltage help regional grids absorb and distribute that power.",
         "Such a grid moves large blocks of power from distant sources to the regions that use it. A voltage sag in the surrounding alternating current network can disrupt a converter and, in severe cases, set off a chain of failures ending in blackout."
       ],
@@ -7077,6 +7086,36 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-342"
+        }
+      ]
+    },
+    "tech:grid-flexible-ai-computing-c593e0fd-d37f-5d24-abd3-c625a67e2c92": {
+      "level": 8,
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
+        "The control software receives a signal from a utility or grid operator. It then pauses or delays low-priority jobs, gives some jobs fewer processors, limits processor power or moves work to another site. Urgent services keep running throughout.",
+        "The purpose is to turn down the computing work itself, rather than cover demand with batteries or generators at the data center. The design limits how far the load can drop, because only work that can slow, wait or move is free to cut."
+      ]
+    },
+    "tech:liquid-cooling-for-data-centers-7520c266-795f-4ae5-95a9-cc8ede19fce1": {
+      "level": 9,
+      "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
+        "In direct-to-chip cooling, coolant flows through a cold plate on each hot processor and picks up its heat. A distribution unit then passes that heat to the building's water loop. In immersion cooling, servers sit in a bath of fluid that does not conduct electricity.",
+        "Liquids carry far more heat than air, which suits densely packed racks of powerful chips. The loop can run with warmer water, so chillers can often be reduced or removed. Bringing fluid to the hardware adds maintenance work and, in piped systems, a risk of coolant leaks."
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "As hyperscale data centers continue to consume large amounts of water and AI workloads grow more intensive, traditional air-based cooling methods will likely become insufficient.",
+          "verdict": null,
+          "about": {
+            "title": "Advanced Cooling Technologies",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-454"
         }
       ]
     }
